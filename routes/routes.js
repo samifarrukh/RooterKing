@@ -186,11 +186,11 @@ router.post("/api/chat", async (req, res) => {
 
     // Manual/Rule-based Fallback
     if (msg.includes("price") || msg.includes("cost") || msg.includes("how much")) {
-        reply = "Pricing depends on the job. We offer competitive rates and free estimates. Call us at +1 780-456-8060 for a quote!";
+        reply = "Pricing depends on the job. We offer competitive rates and free estimates. Call us at +1 780-604-6878 for a quote!";
     } else if (msg.includes("book") || msg.includes("service") || msg.includes("hire") || msg.includes("help")) {
-        reply = "You can book a service by visiting our 'Contact' page or calling +1 780-456-8060. We're here 24/7!";
+        reply = "You can book a service by visiting our 'Contact' page or calling +1 780-604-6878. We're here 24/7!";
     } else if (msg.includes("emergency") || msg.includes("burst") || msg.includes("flood")) {
-        reply = "EMERGENCY! Please call +1 780-456-8060 immediately. Our 24/7 mobile units are ready to help!";
+        reply = "EMERGENCY! Please call +1 780-604-6878 immediately. Our 24/7 mobile units are ready to help!";
     } else if (msg.includes("where") || msg.includes("location") || msg.includes("canada")) {
         reply = "We are located in Edmonton, Alberta, and serve most surrounding areas in Canada!";
     } else if (msg.includes("who") || msg.includes("company") || msg.includes("rooter king")) {
@@ -202,7 +202,7 @@ router.post("/api/chat", async (req, res) => {
     if (aiModel && !reply) {
         try {
             const prompt = `You are a plumbing assistant for "Rooter King Canada". 
-            Services: EMERGENCY (+1 780-456-8060), Drain Cleaning, Water Heaters.
+            Services: EMERGENCY (+1 780-604-6878), Drain Cleaning, Water Heaters.
             Rules: Short answers. Professional. No markdown. Tell them to book on Contact page.
             User: ${message}`;
             
@@ -214,7 +214,7 @@ router.post("/api/chat", async (req, res) => {
             if (aiError.response && aiError.response.promptFeedback) {
                 console.error("Safety Feedback:", JSON.stringify(aiError.response.promptFeedback));
             }
-            if (!reply) reply = "I'm having trouble with my AI brain right now (Error: " + (aiError.message || "Unknown") + "). Please call our team at +1 780-456-8060 for help!";
+            if (!reply) reply = "I'm having trouble with my AI brain right now (Error: " + (aiError.message || "Unknown") + "). Please call our team at +1 780-604-6878 for help!";
         }
     }
 
