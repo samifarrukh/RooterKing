@@ -1,508 +1,662 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Plumber in Edmonton AB | 24/7 Emergency Plumbing Services, Drain Cleaning & Repairs</title>
-<meta 
-  name="description" 
-  content="Need a reliable plumber in Edmonton AB? Rooter King Canada offers 24/7 emergency plumbing, drain cleaning, leak repair, water heater installation, sewer line repair, and residential plumbing services. Call today."
->
-<meta property="og:title" content="Plumber in Edmonton | Rooter King Canada">
-<meta property="og:description" content="24/7 emergency plumbing, drain cleaning, leak repair, water heater installation, and more in Edmonton.">
-<meta property="og:image" content="https://rooterkingcanada.com/images/og-image.jpg">
-<meta property="og:url" content="https://rooterkingcanada.com">
-<meta property="og:type" content="website">
-
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Plumber in Edmonton | Rooter King Canada">
-<meta name="twitter:description" content="Professional plumbing services in Edmonton. Fast response times and upfront pricing.">
-<meta name="twitter:image" content="https://rooterkingcanada.com/images/og-image.jpg">
-<link rel="icon" type="image/png" href="/images/circle2.jpg">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Plumber",
-  "name": "Rooter King Canada",
-  "url": "https://rooterkingcanada.com",
-  "telephone": "+1-780-604-6878",
-  "areaServed": {
-    "@type": "City",
-    "name": "Edmonton"
-  },
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Edmonton",
-    "addressRegion": "AB",
-    "addressCountry": "CA"
-  }
-}
-</script>
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plumber in Edmonton AB | Rooter King Canada — +1 (780) 604-6878</title>
+  <meta name="description" content="Need a reliable plumber in Edmonton AB? Rooter King Canada offers 24/7 emergency plumbing, drain cleaning, leak repair, water heater installation, and residential plumbing services." />
+  <link rel="icon" type="image/jpeg" href="/images/circle2.jpg" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Swiper.js for Carousel -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    body { font-family: 'Plus Jakarta Sans', sans-serif; }
-    .bg-gradient-valvoro { background: linear-gradient(135deg, #0f4392 0%, #1e3a8a 100%); }
-    .rounded-valvoro { border-radius: 3.5rem; }
-    .glass-card {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.4);
-}
+    body {
+      font-family: 'Mulish', 'Muli', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 27px;
+      color: #4c5165;
+    }
+    .rk-heading {
+      font-family: 'Manrope', sans-serif;
+      font-size: 40px;
+      font-weight: 700;
+      line-height: 55px;
+      color: #253041;
+    }
+    @media (max-width: 640px) {
+      .rk-heading {
+        font-size: 30px;
+        line-height: 40px;
+      }
+    }
+    .rk-paragraph {
+      font-family: 'Mulish', 'Muli', sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 27px;
+      color: #4c5165;
+    }
+    .rk-btn {
+      font-family: 'Manrope', sans-serif;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 24px;
+      letter-spacing: 1px;
+      color: #fff;
+    }
+    .rk-circle-text {
+      font-family: 'Manrope', sans-serif;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 26px;
+    }
+    @media (max-width: 640px) {
+      .rk-circle-text {
+        font-size: 11px;
+        line-height: 13px;
+      }
+    }
+    .hero-portrait-mask {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 18%, black 92%, transparent 100%), linear-gradient(to bottom, black 78%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, transparent 0%, black 18%, black 92%, transparent 100%), linear-gradient(to bottom, black 78%, transparent 100%);
+      mask-composite: intersect;
+    }
   </style>
 </head>
-<body class="bg-[#f8fafc] text-[#0f172a]">
+<body class="bg-white antialiased">
 
   <%- include('partials/navbar') %>
 
   <main>
-    <!-- HERO SECTION -->
-    <section class="max-w-[1500px] mx-auto px-4 py-8">
-      <div class="bg-[#245bb1] rounded-valvoro p-8 lg:p-20 relative overflow-hidden min-h-[750px] flex items-center">
-        <!-- Background Accents -->
-    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-white opacity-5 rounded-full blur-xl -mr-64 -mt-64"></div>
-        
-        <div class="container mx-auto grid lg:grid-cols-2 lg:gap-12 items-center relative z-10">
-          <div class="space-y-10 text-white">
-            <div class="flex items-center gap-4 bg-white/10 backdrop-blur-md w-fit pr-6 pl-2 py-2 rounded-full border border-white/20">
-               <div class="bg-white w-12 h-12 rounded-full flex items-center justify-center">
-                  <img src="/images/Google__G__logo.svg.png" class="w-6 h-6" alt="Google">
-               </div>
-               <div>
-                  <div class="flex items-center gap-1">
-                    <span class="text-xl font-black">4.9</span>
-                    <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                  </div>
-                  <p class="text-[10px] uppercase font-bold opacity-70 tracking-widest">4.9/5 Google Reviews</p>
-               </div>
-            </div>
+    <!-- 1. HERO SECTION (TALL MOBILE & CRISP DESKTOP BANNER + OVERLAPPING #E22B29 QUOTE CARD) -->
+    <section class="relative bg-white pt-0 pb-14 lg:pt-8 lg:pb-24 overflow-x-clip">
+      <div class="max-w-[1400px] mx-auto px-0 lg:px-6 relative">
+        <!-- Hero Banner with Crisp Attached Background Image -->
+        <div class="relative rounded-none overflow-hidden lg:overflow-visible min-h-[540px] sm:min-h-[560px] lg:min-h-[520px] flex items-center">
+          <img
+            src="/assets/aistudio/plumber2-slider-bg-_1__8f68cdb0.webp"
+            alt="Rooter King Canada Plumber Holding Clock"
+            class="absolute inset-0 w-full h-full object-cover object-[52%_center] lg:object-center pointer-events-none select-none"
+          />
 
-           <h1 class="text-6xl lg:text-[7rem] font-black leading-[0.9] tracking-tighter uppercase">
-  Plumber <br>
-  <span class="text-white/70">In Edmonton</span>
-   </h1>
-            
-            <div class="max-w-md">
-              <div class="h-1 w-12 bg-[#22d3ee] mb-6"></div>
-             <p class="text-lg lg:text-xl font-medium leading-relaxed opacity-90">
-  Need a trusted plumber in Edmonton? Rooter King Canada offers 24/7 emergency plumbing, drain cleaning, leak detection, water heater installation, sewer line repairs, and residential plumbing services across Edmonton. Fast response times and upfront pricing.
-</p>
-            </div>
+          <div class="relative z-10 w-full px-5 sm:px-12 lg:pl-[11%] xl:pl-[12%] lg:pr-12 pt-12 pb-24 sm:py-16 lg:py-20">
+            <div class="max-w-[560px] space-y-5 sm:space-y-6 drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)] lg:drop-shadow-none">
+              <h1 class="text-white text-[30px] sm:text-4xl lg:text-[42px] font-extrabold leading-[1.15] tracking-tight" style="font-family: 'Manrope', sans-serif;">
+                Trusted<br />
+                Residential &amp; Commercial<br />
+                Plumbing Solutions in Edmonton.
+              </h1>
 
-            <div class="flex items-center gap-6">
-               <a href="/contact" class="bg-[#22d3ee] text-[#0a0f1d] px-8 py-5 rounded-full font-black flex items-center gap-3 hover:scale-105 transition-all shadow-2xl">
-                  <span>Book Appointment</span>
-                  <div class="bg-[#0a0f1d] text-white rounded-full p-1">
-                     <svg class="w-4 h-4 rotate-[-45deg]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-                  </div>
-               </a>
-            </div>
+              <ul class="space-y-2.5 sm:space-y-3 pt-0.5" style="font-family: 'Mulish', 'Muli', sans-serif;">
+                <li class="flex items-center gap-2.5 sm:gap-3 text-white text-[14px] sm:text-base font-medium">
+                  <span class="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#09285b] text-white flex items-center justify-center text-[9px] sm:text-[10px] shrink-0">
+                    <i class="fa-solid fa-check"></i>
+                  </span>
+                  <span>Quality plumbing, drain &amp; heating services</span>
+                </li>
+                <li class="flex items-center gap-2.5 sm:gap-3 text-white text-[14px] sm:text-base font-medium">
+                  <span class="w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#09285b] text-white flex items-center justify-center text-[9px] sm:text-[10px] shrink-0">
+                    <i class="fa-solid fa-check"></i>
+                  </span>
+                  <span>24/7 emergency dispatch &amp; upfront pricing</span>
+                </li>
+              </ul>
 
-            <div class="flex gap-16 pt-8">
-               <div>
-                  <p class="text-4xl lg:text-5xl font-black">15K+</p>
-                  <p class="text-sm font-bold opacity-70 uppercase tracking-widest mt-2">Satisfied Clients</p>
-               </div>
-               <div>
-                  <p class="text-4xl lg:text-5xl font-black">250+</p>
-                  <p class="text-sm font-bold opacity-70 uppercase tracking-widest mt-2">Projects Done</p>
-               </div>
+              <div class="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
+                <a
+                  href="/contact"
+                  class="inline-flex items-center justify-center bg-[#E22B29] hover:bg-[#c5201e] text-white px-7 py-3 sm:px-9 sm:py-3.5 rounded-full shadow-lg transition-all text-sm sm:text-base font-semibold tracking-wide"
+                  style="font-family: 'Manrope', sans-serif;"
+                >
+                  Contact us
+                </a>
+                <a
+                  href="tel:+17806046878"
+                  class="inline-flex items-center gap-2 text-white bg-[#09285b] hover:bg-[#0d3577] font-semibold text-xs sm:text-sm px-5 py-3 sm:px-6 sm:py-3.5 rounded-full shadow-lg transition-colors"
+                  style="font-family: 'Manrope', sans-serif;"
+                >
+                  <i class="fa-solid fa-phone text-[#E22B29] bg-white rounded-full w-5 h-5 flex items-center justify-center text-[10px]"></i>
+                  <span>+1 (780) 604-6878</span>
+                </a>
+              </div>
             </div>
           </div>
+        </div>
 
-          <div class="hidden lg:flex justify-end relative">
-             <div class="relative w-[500px]">
-                <!-- Main Plumber Circle -->
-                <div class="w-[450px] h-[580px] rounded-full overflow-hidden border-[15px] border-white/10 relative z-20">
-                   <img src="/images/water-heater.jpg" class="w-full h-full object-cover" alt="Plumber">
-                </div>
-                <!-- Small Floating Circle -->
-                <div class="absolute bottom-0 -left-20 w-[280px] h-[280px] rounded-full overflow-hidden border-[10px] border-[#245bb1] z-30 shadow-2xl">
-                   <img src="/images/image2.jpg" alt="circle" class="w-full h-full object-cover">
-                </div>
-                <!-- Emergency Badge -->
-                <div class="absolute top-20 -right-10 bg-[#0a0f1d] p-4 rounded-3xl z-40 text-white shadow-2xl border border-white/10 w-34 text-center">
-                   <div class="w-12 h-12 bg-red-500 rounded-xl mx-auto flex items-center justify-center mb-4 animate-pulse">
-                      <svg class="w-6 h-6" fill="white" viewBox="0 0 24 24"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.63-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
-                   </div>
-                   <p class="uppercase font-black text-xs tracking-widest mb-1">Emergency</p>
-                   <p class="text-[10px] opacity-60 font-bold mb-4 leading-tight">Typical arrival 5-10 min</p>
-                  
-                     <i class="fa-solid text-2xl fa-truck-moving"></i>
-                   </div>
-                </div>
-             </div>
+        <!-- Overlapping #E22B29 Red Quote Card -->
+        <div class="relative z-20 -mt-12 px-5 sm:px-8 lg:px-0 mx-auto max-w-md lg:max-w-[330px] lg:mt-0 lg:absolute lg:-bottom-14 lg:right-[11%] xl:right-[12%]">
+          <div class="bg-[#E22B29] text-white rounded-[20px] sm:rounded-[22px] px-6 pt-8 pb-6 sm:px-7 sm:pt-10 sm:pb-8 shadow-[0_20px_50px_rgba(226,43,41,0.32)] relative">
+            <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#b81d1b] text-white flex items-center justify-center shadow-md absolute -top-5 left-6 sm:left-7">
+              <i class="fa-solid fa-quote-left text-sm sm:text-base"></i>
+            </div>
+            <p class="text-white/95 text-[13.5px] sm:text-[14.5px] leading-[1.6] sm:leading-[1.7] font-normal" style="font-family: 'Mulish', 'Muli', sans-serif;">
+              Reliable and efficient, our Edmonton team always strives for excellence. We focus on delivering top-notch results, ensuring satisfaction with every project. Your needs are our priority.
+            </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ABOUT SECTION -->
-    <section class="py-24 max-w-7xl mx-auto px-6">
-      <div class="grid lg:grid-cols-2 gap-20 items-center">
-        <div class="relative">
-           <div class="grid grid-cols-2 gap-4">
-              <img src="/images/home-tools2.jpg" alt="Licensed plumber repairing sink in Edmonton" class="rounded-[2.5rem] w-full h-[450px] object-cover mt-12 shadow-xl">
-              <img src="/images/pipe-inside2.jpg" alt="Licensed plumber repairing sink in Edmonton" class="rounded-[2.5rem] w-full h-[450px] object-cover shadow-xl">
-           </div>
-           <!-- Floating Stats -->
-           <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-white p-8 rounded-[2rem] shadow-xl border border-slate-100 flex flex-col items-center text-center w-50">
-              <div class="w-8 h-8 bg-blue-50 rounded-full flex items-center justify-center mb-4">
-                 <svg class="w-7 h-7 text-[#0f4392]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
-              </div>
-              <p class="text-4xl font-black text-[#22d3ee]">25+</p>
-              <p class="text-[10px] font-black uppercase tracking-widest mt-2">Years of Experience</p>
-           </div>
-        </div>
+    <!-- 2. 3-STEP PROCESS CIRCLES (SINGLE COMPACT ROW ON MOBILE + DESKTOP) -->
+    <section class="py-8 sm:py-12 lg:py-16 bg-white">
+      <div class="max-w-5xl mx-auto px-2 sm:px-6">
+        <div class="flex flex-row items-center justify-center gap-2 sm:gap-6 md:gap-10">
+          <!-- Circle 1: Book Online (White circle with #E22B29 Red Icon) -->
+          <a href="/contact" class="group flex flex-col items-center shrink-0">
+            <div class="w-[88px] h-[88px] sm:w-[150px] sm:h-[150px] md:w-[215px] md:h-[215px] rounded-full bg-white shadow-[0_12px_35px_rgba(37,48,65,0.09)] flex flex-col items-center justify-center gap-1 sm:gap-2.5 md:gap-3 group-hover:-translate-y-1.5 transition-transform duration-300">
+              <i class="fa-regular fa-calendar-days text-xl sm:text-3xl md:text-4xl text-[#E22B29]"></i>
+              <span class="rk-circle-text text-[#E22B29] text-center px-1">Book Online</span>
+            </div>
+          </a>
 
-        <div class="space-y-8">
-          <p class="text-[#22d3ee] font-black uppercase tracking-widest text-sm">
-  24/7 Emergency Plumbing Services In Edmonton
-</p>
-           <h2 class="text-5xl lg:text-7xl font-black leading-tight text-[#0f172a] tracking-tight">Trusted Edmonton Plumbers For Residential & Commercial Services</h2>
-           <p class="text-lg text-slate-500 font-medium leading-relaxed">
-          Looking for a trusted plumber in Edmonton? Rooter King Canada offers expert plumbing services including drain cleaning, clogged drain repair, leak detection, water heater installation, sewer line repair, and 24/7 emergency plumbing. Our licensed and insured plumbers proudly serve Edmonton and surrounding areas with fast response times, quality workmanship, and transparent pricing.
+          <!-- Curved Blue Arrow SVG -->
+          <div class="flex items-center justify-center shrink-0">
+            <svg class="w-5 h-3 sm:w-9 sm:h-5 md:w-14 md:h-8" viewBox="0 0 56 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 24C16 10 34 8 48 20" stroke="#0052da" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M40 22L50 22L47 12" stroke="#0052da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
 
-           </p>
-           
-           <div class="grid grid-cols-2 gap-y-4">
-              <div class="flex items-center gap-3">
-                 <div class="w-6 h-6 bg-[#22d3ee] rounded-full flex items-center justify-center text-[#0f172a]">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-                 </div>
-                 <span class="font-bold text-slate-800">Licensed & Insured</span>
-              </div>
-              <div class="flex items-center gap-3">
-                 <div class="w-6 h-6 bg-[#22d3ee] rounded-full flex items-center justify-center text-[#0f172a]">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-                 </div>
-                 <span class="font-bold text-slate-800">Same-day service</span>
-              </div>
-              <div class="flex items-center gap-3">
-                 <div class="w-6 h-6 bg-[#22d3ee] rounded-full flex items-center justify-center text-[#0f172a]">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-                 </div>
-                 <span class="font-bold text-slate-800">Upfront billing</span>
-              </div>
-              <div class="flex items-center gap-3">
-                 <div class="w-6 h-6 bg-[#22d3ee] rounded-full flex items-center justify-center text-[#0f172a]">
-                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg>
-                 </div>
-                 <span class="font-bold text-slate-800">Expert Team</span>
-              </div>
-           </div>
+          <!-- Circle 2: We Arrive (Center Blue Circle - Unchanged) -->
+          <div class="flex flex-col items-center -mt-2 sm:-mt-5 md:-mt-10 shrink-0">
+            <div class="w-[102px] h-[102px] sm:w-[172px] sm:h-[172px] md:w-[245px] md:h-[245px] rounded-full bg-[#0052da] shadow-[0_18px_45px_rgba(0,82,218,0.32)] flex flex-col items-center justify-center gap-1 sm:gap-2.5 md:gap-3">
+              <i class="fa-solid fa-truck-fast text-xl sm:text-3xl md:text-4xl text-white"></i>
+              <span class="rk-circle-text text-white text-center px-1">We Arrive</span>
+            </div>
+          </div>
 
-           <a href="/about" class="inline-flex items-center gap-3 bg-[#22d3ee] text-[#0f172a] px-10 py-5 rounded-full font-black text-lg hover:bg-slate-900 hover:text-white transition-all group">
-              <span>Read More</span>
-              <div class="bg-white/40 rounded-full p-1 group-hover:bg-[#22d3ee]">
-                 <svg class="w-5 h-5 rotate-[-45deg]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </div>
-           </a>
+          <!-- Curved Blue Arrow SVG -->
+          <div class="flex items-center justify-center shrink-0">
+            <svg class="w-5 h-3 sm:w-9 sm:h-5 md:w-14 md:h-8" viewBox="0 0 56 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 24C16 10 34 8 48 20" stroke="#0052da" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M40 22L50 22L47 12" stroke="#0052da" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+
+          <!-- Circle 3: Solve Problem (White circle with #E22B29 Red Icon) -->
+          <a href="/services" class="group flex flex-col items-center shrink-0">
+            <div class="w-[88px] h-[88px] sm:w-[150px] sm:h-[150px] md:w-[215px] md:h-[215px] rounded-full bg-white shadow-[0_12px_35px_rgba(37,48,65,0.09)] flex flex-col items-center justify-center gap-1 sm:gap-2.5 md:gap-3 group-hover:-translate-y-1.5 transition-transform duration-300">
+              <i class="fa-solid fa-screwdriver-wrench text-xl sm:text-3xl md:text-4xl text-[#E22B29]"></i>
+              <span class="rk-circle-text text-[#253041] group-hover:text-[#E22B29] transition-colors text-center px-1">Solve Problem</span>
+            </div>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- BEFORE & AFTER SECTION -->
-    <section class="py-24 bg-[#f1f5f9]">
-       <div class="max-w-7xl mx-auto px-6 text-center">
-          <p class="text-[#22d3ee] font-black uppercase tracking-widest text-sm mb-4">Before & After</p>
-          <h2 class="text-5xl lg:text-7xl font-black leading-tight text-[#0f172a] tracking-tight mb-20 text-center mx-auto max-w-4xl">
-             Real Repairs. Real Results. Done Right.
-          </h2>
-          
-          <div class="grid md:grid-cols-2 gap-8">
-             <div class="relative group">
-                <img src="/images/BEFORE.jpg"   alt="Plumber repairing sink in Edmonton"
-  loading="lazy"
-  decoding="async" class="w-full h-[500px]  object-cover rounded-[3rem] shadow-xl ">
-                <div class="absolute inset-x-8 bottom-8 text-left">
-                   <span class="bg-white text-[#0f172a] px-6 py-2 rounded-full font-black text-sm uppercase mb-4 inline-block">Before</span>
-                   <p class="text-2xl font-black text-white px-2">Leaking Sink Pipe Causing Damage</p>
-                </div>
-             </div>
-             <div class="relative group">
-                <img src="/images/AFTER.jpg"   alt="Plumber repairing sink in Edmonton"
-  loading="lazy"
-  decoding="async"
-class="w-full h-[500px] object-cover rounded-[3rem] shadow-xl">
-                <div class="absolute inset-x-8 bottom-8 text-left">
-                   <span class="bg-[#22d3ee] text-[#0f172a] px-6 py-2 rounded-full font-black text-sm uppercase mb-4 inline-block">After</span>
-                   <p class="text-2xl font-black text-white px-2">Damage Prevented, Pipe Restored</p>
-                </div>
-             </div>
+    <!-- 3. ABOUT US SECTION -->
+    <section class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        <!-- Left Crisp Square Photo (Screenshot 3) -->
+        <div class="lg:col-span-6">
+          <img
+            src="/assets/aistudio/images_f3563bc8.jpg"
+            alt="Licensed Edmonton Plumber Ready for Plumbing Repair"
+            class="w-full h-[380px] sm:h-[470px] object-cover object-top shadow-md"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- Right Copy -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="flex items-center gap-3 text-[#0052da] text-sm font-semibold" style="font-family: 'Manrope', sans-serif;">
+            <span class="w-8 h-[1px] bg-[#0052da]/60"></span>
+            <span>About Us</span>
+            <span class="w-8 h-[1px] bg-[#0052da]/60"></span>
           </div>
-       </div>
+
+          <h2 class="rk-heading">
+            Over 25+ Years Experience In Plumbing Service
+          </h2>
+
+          <p class="rk-paragraph">
+            Rooter King Canada plumbing professionals are ready for all the plumbing needs you may have. <strong class="text-[#253041]">If we're not on time, you don't pay a dime!</strong> Save On Water Heaters. Schedule An Appt Now. <strong class="text-[#253041]">Services: Drain Cleaning, Water Line Repair,</strong> Water Heater Repair, Water Heater Install.
+          </p>
+
+          <p class="rk-paragraph">
+            We have years of experience across Edmonton and a solid reputation so you can rest assured that you, <strong class="text-[#253041]">your home and your plumbing system are in safe,</strong> reliable hands, so we can get your plumbing system back on track quickly and correctly.
+          </p>
+
+          <div class="pt-3">
+            <a
+              href="/about"
+              class="rk-btn inline-flex items-center justify-center bg-[#0052da] hover:bg-[#0041b3] px-9 py-4 rounded-[5px] transition-colors shadow-sm"
+            >
+              More About
+            </a>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- REVIEWS SECTION -->
-    <section class="py-24 bg-[#f8fafc] overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6">
-        <div class="text-center mb-16">
-          <p class="text-[#22d3ee] font-extrabold uppercase tracking-[0.2em] text-xs mb-2">Our Reputation</p>
-          <h2 class="text-5xl lg:text-7xl font-black tracking-tight leading-none text-[#0f172a] mb-6">
-            Trusted by Homeowners <span class="text-[#245bb1]">Across Edmonton</span>
-          </h2>
-          <p class="text-lg text-slate-500 font-medium max-w-2xl mx-auto">
-            Join 15,000+ satisfied customers who rely on Rooter King Canada for 24/7 service.
+    <!-- 4. BEST SERVICE WE OFFER (6-CARD GRID) -->
+    <section class="py-20 lg:py-24 bg-[#f5f8fd]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <h2 class="rk-heading">Best Service We Offer</h2>
+          <p class="rk-paragraph">
+            Trusted residential and commercial plumbing solutions across Edmonton, Sherwood Park, St. Albert, Spruce Grove, and surrounding Alberta areas.
           </p>
         </div>
 
-        <div class="swiper reviews-carousel py-12 px-4">
-          <div class="swiper-wrapper">
-            <!-- Review 1 -->
-            <div class="swiper-slide h-auto">
-              <div class="bg-white/80 backdrop-blur-sm border border-white/30 p-8 rounded-[2.5rem] shadow-lg h-full flex flex-col justify-between relative group hover:scale-[1.02] transition-all duration-300">
-                <div class="absolute top-8 right-8">
-                  <img src="/images/Google__G__logo.svg.png" class="w-5 h-5 " alt="Google">
-                </div>
-                <div>
-                  <div class="flex items-center gap-4 mb-6">
-                    <div class="w-14 h-14 rounded-full border-2 border-[#22d3ee]/20 overflow-hidden shadow-lg">
-                      <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150" alt="user-review" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                      <h4 class="font-black text-[#0f172a]">Chamili Laskar</h4>
-                      <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                    </div>
-                  </div>
-                  <p class="text-[#0f172a]/80 text-base font-medium leading-relaxed mb-6 italic">
-                    "I had my hot water tank removed and a new one installed a few days ago. The job was done quite carefully and neatly. Reasonable price!"
-                  </p>
-                </div>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Edmonton, AB</p>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <% services.forEach(service => { %>
+            <article class="bg-white rounded-[10px] p-6 shadow-[0_10px_40px_rgba(37,48,65,0.05)] hover:-translate-y-1.5 hover:shadow-[0_20px_45px_rgba(37,48,65,0.09)] transition-all duration-300 flex flex-col">
+              <a href="/services/<%= service.slug %>" class="block rounded-[8px] overflow-hidden h-56 mb-6">
+                <img
+                  src="<%= service.image %>"
+                  alt="<%= service.title %>"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+              </a>
+              <h3 class="text-[22px] font-bold text-[#253041] leading-snug mb-3" style="font-family: 'Manrope', sans-serif;">
+                <a href="/services/<%= service.slug %>" class="hover:text-[#0052da] transition-colors">
+                  <%= service.title %>
+                </a>
+              </h3>
+              <p class="rk-paragraph mb-5 flex-1">
+                <%= service.shortDesc %>
+              </p>
+              <div>
+                <a
+                  href="/services/<%= service.slug %>"
+                  class="inline-flex items-center gap-1.5 text-sm font-bold text-[#253041] hover:text-[#0052da] transition-colors"
+                  style="font-family: 'Manrope', sans-serif;"
+                >
+                  <span>Read More</span>
+                  <span>»</span>
+                </a>
               </div>
-            </div>
-
-            <!-- Review 2 -->
-            <div class="swiper-slide h-auto">
-              <div class="bg-white/80 backdrop-blur-sm border border-white/30 p-8 rounded-[2.5rem] shadow-lg h-full flex flex-col justify-between relative group hover:scale-[1.02] transition-all duration-300">
-                <div class="absolute top-8 right-8">
-                  <img src="/images/Google__G__logo.svg.png" class="w-5 h-5 " alt="Google">
-                </div>
-                <div>
-                  <div class="flex items-center gap-4 mb-6">
-                    <div class="w-14 h-14 rounded-full border-2 border-[#22d3ee]/20 overflow-hidden shadow-lg">
-                      <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150" alt="user-review" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                      <h4 class="font-black text-[#0f172a]">Sajjad Khandker</h4>
-                      <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                    </div>
-                  </div>
-                  <p class="text-[#0f172a]/80 text-base font-medium leading-relaxed mb-6 italic">
-                    "Excellent plumbing service and reasonable price. Setup the bathroom vanity with basin and unclogged the drainage pipe of my house."
-                  </p>
-                </div>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Edmonton, AB</p>
-              </div>
-            </div>
-
-            <!-- Review 3 -->
-            <div class="swiper-slide h-auto">
-              <div class="bg-white/80 backdrop-blur-sm border border-white/30 p-8 rounded-[2.5rem] shadow-lg h-full flex flex-col justify-between relative group hover:scale-[1.02] transition-all duration-300">
-                <div class="absolute top-8 right-8">
-                  <img src="/images/Google__G__logo.svg.png" class="w-5 h-5 " alt="Google">
-                </div>
-                <div>
-                  <div class="flex items-center gap-4 mb-6">
-                    <div class="w-14 h-14 rounded-full border-2 border-[#22d3ee]/20 overflow-hidden shadow-lg">
-                      <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&q=80&w=150" alt="user-review" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                      <h4 class="font-black text-[#0f172a]">Jebin Thomas</h4>
-                      <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                    </div>
-                  </div>
-                  <p class="text-[#0f172a]/80 text-base font-medium leading-relaxed mb-6 italic">
-                    "Excellent and timely service will recommend to everyone who ever wants a plumbing related job."
-                  </p>
-                </div>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Edmonton, AB</p>
-              </div>
-            </div>
-
-            <!-- Review 4 -->
-            <div class="swiper-slide h-auto">
-              <div class="bg-white/80 backdrop-blur-sm border border-white/30 p-8 rounded-[2.5rem] shadow-lg h-full flex flex-col justify-between relative group hover:scale-[1.02] transition-all duration-300">
-                <div class="absolute top-8 right-8">
-                  <img src="/images/Google__G__logo.svg.png" class="w-5 h-5 " alt="Google">
-                </div>
-                <div>
-                  <div class="flex items-center gap-4 mb-6">
-                    <div class="w-14 h-14 rounded-full border-2 border-[#22d3ee]/20 overflow-hidden shadow-lg">
-                      <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" alt="user-review" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                      <h4 class="font-black text-[#0f172a]">Kazi Aurangzeb</h4>
-                      <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                    </div>
-                  </div>
-                  <p class="text-[#0f172a]/80 text-base font-medium leading-relaxed mb-6 italic">
-                    "Excellent service and highly recommended. Professional and fast."
-                  </p>
-                </div>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Edmonton, AB</p>
-              </div>
-            </div>
-
-            <!-- Review 5 -->
-            <div class="swiper-slide h-auto">
-              <div class="bg-white/80 backdrop-blur-sm border border-white/30 p-8 rounded-[2.5rem] shadow-lg h-full flex flex-col justify-between relative group hover:scale-[1.02] transition-all duration-300">
-                <div class="absolute top-8 right-8">
-                <img src="/images/Google__G__logo.svg.png" class="w-5 h-5 " alt="Google">
-                </div>
-                <div>
-                  <div class="flex items-center gap-4 mb-6">
-                    <div class="w-14 h-14 rounded-full border-2 border-[#22d3ee]/20 overflow-hidden shadow-lg">
-                      <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&q=80&w=150" alt="user-review" class="w-full h-full object-cover">
-                    </div>
-                    <div>
-                      <h4 class="font-black text-[#0f172a]">Shabbir Ahmed</h4>
-                      <div class="flex text-yellow-400 text-xs">★★★★★</div>
-                    </div>
-                  </div>
-                  <p class="text-[#0f172a]/80 text-base font-medium leading-relaxed mb-6 italic">
-                    "Extremely professional and friendly person. Great service overall."
-                  </p>
-                </div>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest">Edmonton, AB</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Pagination and Navigation -->
-
+            </article>
+          <% }) %>
+        </div>
+      </div>
     </section>
 
-    <!-- FIND US ON MAP SECTION -->
-    <section class="py-24 px-6 bg-white relative">
-      <div class="max-w-[1400px] mx-auto relative h-[600px]">
-        <div class="w-full h-full rounded-[3rem] overflow-hidden shadow-xl relative border-8 border-white ring-1 ring-slate-200">
-          <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d4251.327053125136!2d-113.47925172157944!3d53.606939607614045!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x65fc2158651dd677%3A0xabf46de82f535c62!2sRooter%20King%20Canada!5e1!3m2!1sen!2s!4v1778829525139!5m2!1sen!2s"
-            width="100%"
-            height="100%"
-            style="border:0;"
-            allowfullscreen=""
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
-          </iframe>
+    <!-- 5. BLUE STATS BANNER -->
+    <section class="bg-[#0052da] text-white py-20 lg:py-24 relative overflow-hidden">
+      <!-- Radial circle highlight matching Screenshot 6 -->
+      <div class="hidden lg:block absolute right-10 top-1/2 -translate-y-1/2 w-[520px] h-[520px] rounded-full bg-white/[0.06] pointer-events-none"></div>
 
-          <!-- Floating Info Card -->
-          <div class="absolute top-10 left-10 w-80 bg-[#0f172a] text-white p-10 rounded-[2.5rem] shadow-xl border border-white/10 z-20 hidden sm:block">
-            <div class="flex items-start gap-4 mb-8">
-              <div class="w-14 h-14 bg-[#245bb1] rounded-2xl flex items-center justify-center shrink-0 shadow-lg">
-                <svg class="w-7 h-7 text-[#22d3ee]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
-              </div>
-              <div>
-                <h3 class="text-2xl font-black leading-tight">Rooter King <br><span class="text-[#22d3ee]">Canada</span></h3>
-                <p class="text-white/50 text-xs font-bold uppercase tracking-widest mt-1">Edmonton, Alberta</p>
-              </div>
-            </div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+        <!-- Left Copy + Rating Box -->
+        <div class="lg:col-span-5 space-y-8">
+          <h2 class="text-white" style="font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 700; line-height: 52px;">
+            We Are Always<br />
+            Different From Other<br />
+            Services.
+          </h2>
 
-            <div class="space-y-6">
-              <div class="flex items-center gap-3">
-                <div class="w-2.5 h-2.5 bg-green-500 rounded-full animate-pulse shadow-[0_0_15px_rgba(34,197,94,0.6)]"></div>
-                <p class="text-sm font-bold flex-1 tracking-tight">Open 24/7 Emergency Service</p>
-              </div>
-              <div class="h-px bg-white/10 w-full"></div>
-              <a href="#" class="inline-flex items-center gap-3 text-[#22d3ee] font-black text-sm uppercase tracking-tight hover:gap-5 transition-all group">
-                Get Directions 
-                <svg class="w-5 h-5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
+          <div class="inline-flex items-center gap-5 bg-white rounded-[8px] px-7 py-5 shadow-lg">
+            <span class="text-4xl font-extrabold text-[#E22B29]" style="font-family: 'Manrope', sans-serif;">15K+</span>
+            <div>
+              <div class="text-[#E22B29] text-sm tracking-widest mb-1">★★★★★</div>
+              <p class="text-sm font-bold text-[#253041]">Customer Review</p>
             </div>
           </div>
-          
-          <!-- Map Label Tag -->
-          <div class="absolute bottom-8 right-8 bg-white/90 backdrop-blur-md px-8 py-4 rounded-full shadow-lg border border-slate-200 z-10">
-            <p class="text-[11px] font-black uppercase tracking-[0.2em] text-[#245bb1]">Serving Greater Edmonton Area</p>
+        </div>
+
+        <!-- Right 2x2 Stats Grid -->
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-10">
+          <div class="flex items-center gap-5">
+            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-faucet-drip text-4xl"></i>
+            </div>
+            <div>
+              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">250+</p>
+              <p class="text-sm text-blue-100">Running &amp; Done Projects</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-5">
+            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-user-tie text-4xl"></i>
+            </div>
+            <div>
+              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">25+</p>
+              <p class="text-sm text-blue-100">Years Experience</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-5">
+            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-sink text-4xl"></i>
+            </div>
+            <div>
+              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">15K+</p>
+              <p class="text-sm text-blue-100">Happy Clients</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-5">
+            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-screwdriver-wrench text-4xl"></i>
+            </div>
+            <div>
+              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">24/7</p>
+              <p class="text-sm text-blue-100">Emergency Dispatch</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- EMERGENCY BANNER -->
-    <section class="py-24 px-6">
-       <div class="max-w-7xl mx-auto bg-gradient-valvoro rounded-[4rem] p-10 lg:p-20 relative overflow-hidden flex flex-col lg:flex-row items-center gap-16">
-          <div class="flex-1 relative z-10">
-             <img src="/images/u1.jpeg" class="rounded-[3rem] w-full h-[400px] object-cover shadow-2xl skew-y-1">
-             <!-- Floating Icon -->
-             <div class="absolute top-1/2 -right-12 -translate-y-1/2 hidden sm:block w-24 h-24 bg-white rounded-full flex items-center justify-center p-2 shadow-2xl">
-                <div class="bg-blue-50 w-54  h-full rounded-full flex items-center justify-center">
-                   <img class="rounded-full w-[200px]" src="/images/circle2.jpg" alt="logo image">
+    <!-- 6. OUR LATEST PROJECT (EXACT 3-COLUMN STAGGERED MASONRY GRID) -->
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+          <h2 class="rk-heading">Our Latest Project</h2>
+          <p class="rk-paragraph">
+            Real plumbing installations, drain cleaning, and water heater projects completed by Rooter King Canada across Edmonton.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-12" id="project-filters" style="font-family: 'Manrope', sans-serif;">
+          <button type="button" data-filter="all" class="project-filter-btn bg-[#0052da] text-white px-7 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            All Project
+          </button>
+          <button type="button" data-filter="bathroom" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            Bathroom
+          </button>
+          <button type="button" data-filter="drain" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            Drain &amp; Sewer
+          </button>
+          <button type="button" data-filter="kitchen" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            Kitchen
+          </button>
+          <button type="button" data-filter="water-heater" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+            Water Heater
+          </button>
+        </div>
+
+        <!-- Exact 3-column staggered masonry layout (sharp corners like Screenshots 7 & 8) -->
+        <%
+          const col1 = [projects[0], projects[2], projects[6]].filter(Boolean);
+          const col2 = [projects[1], projects[3], projects[5]].filter(Boolean);
+          const col3 = [projects[8], projects[4], projects[7]].filter(Boolean);
+        %>
+        <div class="grid md:grid-cols-3 gap-6 items-start">
+          <!-- Column 1: Tall + Medium + Medium -->
+          <div class="space-y-6">
+            <% col1.forEach((proj, i) => { %>
+              <div
+                class="project-item relative group overflow-hidden cursor-pointer shadow-sm"
+                data-category="<%= proj.category %>"
+                onclick="openLightbox('<%= proj.image %>', '<%= proj.title %> — <%= proj.location %>')"
+              >
+                <img
+                  src="<%= proj.image %>"
+                  alt="<%= proj.title %>"
+                  class="w-full <%= i === 0 ? 'h-[430px]' : 'h-[250px]' %> object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#222b3d]/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 text-white">
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-[#3b82f6] mb-1"><%= proj.location %></span>
+                  <h3 class="text-base font-bold" style="font-family: 'Manrope', sans-serif;"><%= proj.title %></h3>
                 </div>
-             </div>
+              </div>
+            <% }) %>
           </div>
-          
-          <div class="flex-1 space-y-8 text-white">
-             <p class="text-[#22d3ee] font-black uppercase tracking-widest text-sm">Get in Touch</p>
-             <h2 class="text-5xl lg:text-7xl font-black leading-[0.9] tracking-tighter uppercase">Need Help Right Now? <br>Call Our Emergency Line.</h2>
-             
-           <div class="flex flex-col sm:flex-row items-center gap-6 w-full">
 
-  <a href="tel:+17806046878"
-     class="bg-[#22d3ee] text-[#0f172a]
-     px-5 py-3 rounded-full
-     font-black text-lg
-     flex items-center gap-4 justify-center
-     hover:scale-105 transition-all
-     max-w-full
-     shadow-2xl shadow-cyan-900
-     border-4 border-cyan-400/20
-     hover:shadow-[0_0_35px_rgba(15,64,148,0.9),0_0_80px_rgba(34,211,238,0.4)]">
+          <!-- Column 2: Short + Short + Tall (Screenshot 7 & 8 exact center stagger) -->
+          <div class="space-y-6">
+            <% col2.forEach((proj, i) => { %>
+              <div
+                class="project-item relative group overflow-hidden cursor-pointer shadow-sm"
+                data-category="<%= proj.category %>"
+                onclick="openLightbox('<%= proj.image %>', '<%= proj.title %> — <%= proj.location %>')"
+              >
+                <img
+                  src="<%= proj.image %>"
+                  alt="<%= proj.title %>"
+                  class="w-full <%= i === 2 ? 'h-[430px]' : 'h-[250px]' %> object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#222b3d]/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 text-white">
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-[#3b82f6] mb-1"><%= proj.location %></span>
+                  <h3 class="text-base font-bold" style="font-family: 'Manrope', sans-serif;"><%= proj.title %></h3>
+                </div>
+              </div>
+            <% }) %>
+          </div>
 
-      <div class="bg-[#0f4392] text-white rounded-full p-2 shrink-0">
-        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 20 20">
-          <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
-        </svg>
+          <!-- Column 3: Tall + Medium + Medium -->
+          <div class="space-y-6">
+            <% col3.forEach((proj, i) => { %>
+              <div
+                class="project-item relative group overflow-hidden cursor-pointer shadow-sm"
+                data-category="<%= proj.category %>"
+                onclick="openLightbox('<%= proj.image %>', '<%= proj.title %> — <%= proj.location %>')"
+              >
+                <img
+                  src="<%= proj.image %>"
+                  alt="<%= proj.title %>"
+                  class="w-full <%= i === 0 ? 'h-[430px]' : 'h-[250px]' %> object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#222b3d]/85 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 text-white">
+                  <span class="text-[11px] font-bold uppercase tracking-widest text-[#3b82f6] mb-1"><%= proj.location %></span>
+                  <h3 class="text-base font-bold" style="font-family: 'Manrope', sans-serif;"><%= proj.title %></h3>
+                </div>
+              </div>
+            <% }) %>
+          </div>
+        </div>
       </div>
-
-      <span class="whitespace-nowrap">
-        <span class="mr-2">+1</span>780-604-6878
-      </span>
-
-  </a>
-
-  <p class="text-sm font-bold opacity-70 leading-relaxed max-w-[200px] text-center sm:text-left">
-    Typical arrival: 5–10 minutes, depending on demand and location.
-  </p>
-
-</div>
-       </div>
     </section>
 
+    <!-- 7. DEDICATED MEMBER (4-COLUMN TEAM) -->
+    <section class="py-20 lg:py-24 bg-[#f5f8fd]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <h2 class="rk-heading">Dedicated Member</h2>
+          <p class="rk-paragraph">
+            Our licensed Edmonton plumbers and drain specialists bring certified skill and courteous service to every home.
+          </p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
+          <% team.forEach(member => { %>
+            <div class="bg-white rounded-[16px] overflow-hidden shadow-[0_10px_35px_rgba(37,48,65,0.05)] hover:-translate-y-1.5 transition-all duration-300 group">
+              <div class="h-60 overflow-hidden rounded-[16px]">
+                <img
+                  src="<%= member.image %>"
+                  alt="<%= member.name %>"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+              </div>
+              <div class="px-6 py-6">
+                <h3 class="text-xl font-bold text-[#253041] mb-1" style="font-family: 'Manrope', sans-serif;"><%= member.name %></h3>
+                <p class="text-sm text-[#4c5165]"><%= member.role %></p>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. ONLINE BOOKING SPLIT SECTION -->
+    <%- include('partials/booking-section') %>
+
+    <!-- 9. WHAT PEOPLE'S SAY (SPEECH BUBBLE TESTIMONIALS - SCREENSHOT 12) -->
+    <section class="py-20 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <h2 class="rk-heading">What People's Say</h2>
+          <p class="rk-paragraph">
+            Verified feedback from Edmonton homeowners who trust Rooter King Canada for fast, upfront plumbing repairs.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <% reviews.forEach(review => { %>
+            <div class="flex flex-col">
+              <!-- Speech Bubble Card -->
+              <div class="relative bg-[#f4f7fc] p-9 rounded-[4px] mb-6 flex-1">
+                <!-- Subtle Watermark Quote Icon -->
+                <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none" aria-hidden="true">
+                  <i class="fa-solid fa-quote-right text-[90px] text-[#0052da]/[0.06]"></i>
+                </div>
+                <p class="rk-paragraph relative z-10">
+                  "<%= review.quote %>"
+                </p>
+                <!-- Speech Bubble Triangle Pointer -->
+                <div class="w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-t-[14px] border-t-[#f4f7fc] absolute -bottom-3.5 left-10"></div>
+              </div>
+
+              <!-- Customer Avatar + Name -->
+              <div class="flex items-center gap-4 pl-4">
+                <img
+                  src="<%= review.avatar %>"
+                  alt="<%= review.name %>"
+                  class="w-14 h-14 rounded-full object-cover border-2 border-slate-100 shadow-sm shrink-0"
+                  loading="lazy"
+                />
+                <div>
+                  <h4 class="font-bold text-lg text-[#253041]" style="font-family: 'Manrope', sans-serif;"><%= review.name %></h4>
+                  <p class="text-xs text-[#4c5165]"><%= review.role %></p>
+                </div>
+              </div>
+            </div>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. LATEST NEWS & BLOG (SCREENSHOT 13) -->
+    <section class="py-20 lg:py-24 bg-[#f5f8fd]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+          <h2 class="rk-heading">Latest News &amp; Blog</h2>
+          <p class="rk-paragraph">
+            Practical plumbing maintenance advice and seasonal guides tailored for Edmonton homes.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <% blogs.forEach((post, idx) => { %>
+            <article class="bg-white rounded-[8px] overflow-hidden shadow-[0_10px_35px_rgba(37,48,65,0.05)] hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+              <div class="h-56 overflow-hidden">
+                <img
+                  src="<%= post.image %>"
+                  alt="<%= post.title %>"
+                  class="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
+              </div>
+              <div class="p-7 flex-1 flex flex-col">
+                <p class="text-xs font-semibold text-[#0052da] flex items-center gap-2 mb-3">
+                  <i class="fa-regular fa-clock"></i>
+                  <span><%= post.date %></span>
+                </p>
+                <h3 class="text-xl font-bold text-[#253041] leading-snug mb-5 flex-1" style="font-family: 'Manrope', sans-serif;">
+                  <button
+                    type="button"
+                    onclick="openBlogModal(<%= idx %>)"
+                    class="text-left hover:text-[#0052da] transition-colors cursor-pointer"
+                  >
+                    <%= post.title %>
+                  </button>
+                </h3>
+                <div class="flex items-center gap-6 text-xs text-[#4c5165]">
+                  <span class="inline-flex items-center gap-1.5">
+                    <i class="fa-regular fa-user text-[#0052da]"></i>
+                    <%= post.author %>
+                  </span>
+                  <span class="inline-flex items-center gap-1.5">
+                    <i class="fa-regular fa-comment-dots text-[#0052da]"></i>
+                    <%= post.tag %>
+                  </span>
+                </div>
+              </div>
+            </article>
+          <% }) %>
+        </div>
+      </div>
+    </section>
   </main>
 
+  <!-- Lightbox Modal for Projects -->
+  <div id="project-lightbox" class="hidden fixed inset-0 z-[70] bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="max-w-3xl w-full bg-white rounded-[8px] overflow-hidden shadow-2xl relative">
+      <button type="button" onclick="document.getElementById('project-lightbox').classList.add('hidden')" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[70vh] object-contain bg-slate-900" />
+      <div class="p-4 flex items-center justify-between">
+        <p id="lightbox-caption" class="font-bold text-sm text-[#253041]"></p>
+        <a href="/contact" class="rk-btn bg-[#0052da] px-4 py-2 rounded-[4px] hover:bg-[#0041b3] text-xs">Request Similar Work</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Blog Article Modal -->
+  <div id="blog-modal" class="hidden fixed inset-0 z-[70] bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="max-w-xl w-full bg-white rounded-[8px] overflow-hidden shadow-2xl relative">
+      <button type="button" onclick="document.getElementById('blog-modal').classList.add('hidden')" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black cursor-pointer z-10">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="blog-modal-img" src="" alt="" class="w-full h-56 object-cover" />
+      <div class="p-7">
+        <p id="blog-modal-meta" class="text-xs font-bold text-[#0052da] uppercase tracking-wider mb-2"></p>
+        <h3 id="blog-modal-title" class="text-2xl font-bold text-[#253041] mb-4" style="font-family: 'Manrope', sans-serif;"></h3>
+        <p id="blog-modal-excerpt" class="rk-paragraph mb-6"></p>
+        <div class="flex items-center justify-between pt-4 border-t border-slate-100">
+          <a href="/contact" class="rk-btn bg-[#0052da] px-5 py-2.5 rounded-[4px] hover:bg-[#0041b3]">Book Inspection</a>
+          <a href="tel:+17806046878" class="text-sm font-bold text-[#253041] hover:text-[#0052da]">Call +1 (780) 604-6878</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <%- include('partials/footer') %>
- <%- include('partials/chatbot') %>
-  <!-- Initialize Swiper -->
+  <%- include('partials/chatbot') %>
+
   <script>
-const swiper = new Swiper('.reviews-carousel', {
-  slidesPerView: 1,
-  spaceBetween: 30,
-  loop: true,
+    document.querySelectorAll('.project-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.project-filter-btn').forEach((b) => {
+          b.classList.remove('bg-[#0052da]', 'text-white');
+          b.classList.add('text-[#253041]');
+        });
+        btn.classList.add('bg-[#0052da]', 'text-white');
+        btn.classList.remove('text-[#253041]');
 
-  speed: 800,
+        document.querySelectorAll('.project-item').forEach((item) => {
+          const cat = item.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
 
-  autoplay: {
-    delay: 2500,
-    disableOnInteraction: false,
-  },
+    function openLightbox(src, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('project-lightbox').classList.remove('hidden');
+    }
 
-  breakpoints: {
-    640: { slidesPerView: 1 },
-    768: { slidesPerView: 2 },
-    1024: { slidesPerView: 3 },
-  },
-});
+    const blogData = <%- JSON.stringify(blogs) %>;
+    function openBlogModal(idx) {
+      const post = blogData[idx];
+      if (!post) return;
+      document.getElementById('blog-modal-img').src = post.image;
+      document.getElementById('blog-modal-meta').textContent = post.date + ' • ' + post.tag;
+      document.getElementById('blog-modal-title').textContent = post.title;
+      document.getElementById('blog-modal-excerpt').textContent = post.excerpt;
+      document.getElementById('blog-modal').classList.remove('hidden');
+    }
   </script>
 </body>
 </html>

@@ -1,0 +1,306 @@
+<!-- ONLINE BOOKING SPLIT SECTION (DIRECT WHATSAPP INTEGRATION) -->
+<section id="booking-section" class="grid lg:grid-cols-2 bg-[#222b3d] relative overflow-hidden">
+  <!-- Left: Dark Navy Form -->
+  <div class="relative px-6 sm:px-12 lg:px-16 xl:px-24 py-16 lg:py-24 text-white flex flex-col justify-center">
+    <div class="max-w-xl w-full mx-auto lg:ml-auto lg:mr-0 relative z-10">
+      <p class="text-[#3b82f6] text-xs font-bold uppercase tracking-[0.18em] mb-2" style="font-family: 'Manrope', sans-serif;">
+        BOOK ONLINE VIA WHATSAPP
+      </p>
+      <h2 class="mb-8 text-white" style="font-family: 'Manrope', sans-serif; font-size: 40px; font-weight: 700; line-height: 52px;">
+        Online Booking For<br />Appointments.
+      </h2>
+
+      <!-- Validation Error Banner -->
+      <div id="booking-error" class="hidden mb-6 bg-red-500/15 border border-red-400/40 text-red-200 px-5 py-4 rounded-[4px] flex items-center gap-3">
+        <i class="fa-solid fa-circle-exclamation text-red-400 text-lg"></i>
+        <p id="booking-error-text" class="text-sm font-medium"></p>
+      </div>
+
+      <form id="whatsapp-booking-form" action="/booking" method="POST" novalidate class="space-y-5" style="font-family: 'Mulish', 'Muli', sans-serif;">
+        <div class="grid sm:grid-cols-2 gap-5">
+          <div>
+            <label for="booking-name" class="block text-sm font-medium text-slate-200 mb-2">
+              Full name here*
+            </label>
+            <input
+              type="text"
+              id="booking-name"
+              name="name"
+              placeholder="John Smith"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#0052da] transition-colors"
+            />
+          </div>
+
+          <div>
+            <label for="booking-email" class="block text-sm font-medium text-slate-200 mb-2">
+              Email here*
+            </label>
+            <input
+              type="email"
+              id="booking-email"
+              name="email"
+              placeholder="you@example.com"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#0052da] transition-colors"
+            />
+          </div>
+
+          <div>
+            <label for="booking-phone" class="block text-sm font-medium text-slate-200 mb-2">
+              Contact number*
+            </label>
+            <input
+              type="tel"
+              id="booking-phone"
+              name="phone"
+              placeholder="+1 (780) 604-6878"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#0052da] transition-colors"
+            />
+          </div>
+
+          <div>
+            <label for="booking-service" class="block text-sm font-medium text-slate-200 mb-2">
+              Select service*
+            </label>
+            <select
+              id="booking-service"
+              name="service"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white focus:outline-none focus:border-[#0052da] transition-colors"
+            >
+              <option value="" disabled selected>Select a plumbing service</option>
+              <option value="Kitchen Plumbing">Kitchen Plumbing</option>
+              <option value="Drain Cleaning">Drain Cleaning</option>
+              <option value="Water Line Repair">Water Line Repair</option>
+              <option value="Bathroom Plumbing">Bathroom Plumbing</option>
+              <option value="Basement Plumbing">Basement Plumbing</option>
+              <option value="Water Heater Services">Water Heater Services</option>
+              <option value="24/7 Emergency Plumbing">24/7 Emergency Plumbing</option>
+              <option value="Sewer Line Camera Inspection">Sewer Line Camera Inspection</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="booking-date" class="block text-sm font-medium text-slate-200 mb-2">
+              Preferred date*
+            </label>
+            <input
+              type="date"
+              id="booking-date"
+              name="date"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white focus:outline-none focus:border-[#0052da] transition-colors [color-scheme:dark]"
+            />
+          </div>
+
+          <div>
+            <label for="booking-time" class="block text-sm font-medium text-slate-200 mb-2">
+              Preferred time*
+            </label>
+            <select
+              id="booking-time"
+              name="time"
+              required
+              class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white focus:outline-none focus:border-[#0052da] transition-colors"
+            >
+              <option value="" disabled selected>Select preferred time</option>
+              <option value="24/7 Emergency (ASAP)">24/7 Emergency (ASAP)</option>
+              <option value="Morning (8:00 AM - 12:00 PM)">Morning (8:00 AM - 12:00 PM)</option>
+              <option value="Afternoon (12:00 PM - 4:00 PM)">Afternoon (12:00 PM - 4:00 PM)</option>
+              <option value="Evening (4:00 PM - 8:00 PM)">Evening (4:00 PM - 8:00 PM)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="booking-address" class="block text-sm font-medium text-slate-200 mb-2">
+            Property address*
+          </label>
+          <input
+            type="text"
+            id="booking-address"
+            name="address"
+            placeholder="Street address, Edmonton, AB"
+            required
+            class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#0052da] transition-colors"
+          />
+        </div>
+
+        <div>
+          <label for="booking-message" class="block text-sm font-medium text-slate-200 mb-2">
+            Additional details*
+          </label>
+          <textarea
+            id="booking-message"
+            name="message"
+            rows="3"
+            placeholder="Describe your plumbing issue or request..."
+            required
+            class="w-full bg-[#323c4f] border border-white/10 rounded-[4px] px-4 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-[#0052da] transition-colors resize-none"
+          ></textarea>
+        </div>
+
+        <button
+          type="submit"
+          class="bg-[#0052da] hover:bg-[#0041b3] px-8 py-4 rounded-[5px] transition-all shadow-lg cursor-pointer inline-flex items-center justify-center gap-3"
+          style="font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 600; line-height: 24px; letter-spacing: 1px; color: #fff;"
+        >
+          <span class="w-6 h-6 rounded-full bg-white flex items-center justify-center p-1 shrink-0">
+            <img src="/assets/aistudio/062b83d4e3e10d2968fbf72b14cd24a7_51cf997b.png" alt="WhatsApp" class="w-full h-full object-contain" />
+          </span>
+          <span>Book Appointment</span>
+        </button>
+      </form>
+    </div>
+
+    <!-- Decorative corner mascot SVG -->
+    <div class="hidden xl:block absolute bottom-0 left-0 w-40 h-40 pointer-events-none opacity-95" aria-hidden="true">
+      <svg viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="58" cy="56" r="26" fill="#f5b895" stroke="#0f172a" stroke-width="5"/>
+        <path d="M30 52C30 32 42 22 58 22C74 22 86 32 86 52H30Z" fill="#0052da" stroke="#0f172a" stroke-width="5"/>
+        <rect x="26" y="48" width="66" height="9" rx="4.5" fill="#1d4ed8" stroke="#0f172a" stroke-width="4"/>
+        <circle cx="49" cy="60" r="3.2" fill="#0f172a"/>
+        <circle cx="67" cy="60" r="3.2" fill="#0f172a"/>
+        <path d="M51 70C54 73 62 73 65 70" stroke="#0f172a" stroke-width="4" stroke-linecap="round"/>
+        <path d="M22 150V114C22 96 36 88 58 88C80 88 94 96 94 114V150H22Z" fill="#dc2626" stroke="#0f172a" stroke-width="5"/>
+        <path d="M40 90V150M76 90V150" stroke="#1e3a8a" stroke-width="9"/>
+        <path d="M112 72L112 122" stroke="#e2e8f0" stroke-width="9" stroke-linecap="round"/>
+        <circle cx="112" cy="68" r="10" stroke="#0f172a" stroke-width="4" fill="#cbd5e1"/>
+        <circle cx="112" cy="126" r="9" stroke="#0f172a" stroke-width="4" fill="#cbd5e1"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- Right: Full-bleed Photo with Video/Emergency Dispatch Trigger -->
+  <div class="relative min-h-[420px] lg:min-h-full overflow-hidden group">
+    <img
+      src="/images/u1.jpeg"
+      alt="Rooter King Canada Plumber Servicing Kitchen Sink in Edmonton"
+      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+    />
+    <div class="absolute inset-0 bg-slate-900/15 flex items-center justify-center">
+      <button
+        type="button"
+        onclick="document.getElementById('dispatch-modal').classList.remove('hidden')"
+        aria-label="Learn about 24/7 rapid dispatch"
+        class="w-24 h-24 rounded-full border-2 border-white bg-white/15 backdrop-blur-sm flex items-center justify-center text-white hover:bg-[#0052da] hover:border-[#0052da] hover:scale-110 transition-all shadow-2xl cursor-pointer"
+      >
+        <i class="fa-solid fa-play text-2xl ml-1"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- 24/7 Dispatch Info Modal -->
+<div id="dispatch-modal" class="hidden fixed inset-0 z-[70] bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+  <div class="bg-white rounded-[8px] max-w-lg w-full p-8 shadow-2xl relative">
+    <button type="button" onclick="document.getElementById('dispatch-modal').classList.add('hidden')" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-xl cursor-pointer">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <p class="text-xs font-bold uppercase tracking-widest text-[#0052da] mb-2">Rooter King Canada</p>
+    <h3 class="text-2xl font-extrabold text-[#253041] mb-3" style="font-family: 'Manrope', sans-serif;">24/7 Rapid Plumbing Dispatch in Edmonton</h3>
+    <p class="text-sm leading-relaxed mb-6" style="font-family: 'Mulish', 'Muli', sans-serif; color: #4c5165;">
+      Our licensed Edmonton technicians are on standby day and night for burst pipes, backed-up drains, leaking water heaters, and full residential or commercial plumbing installations.
+    </p>
+    <div class="bg-[#f4f7fc] p-4 rounded-[6px] flex items-center justify-between gap-4 mb-6">
+      <div>
+        <p class="text-xs uppercase font-bold text-slate-400">Emergency Hotline &amp; WhatsApp</p>
+        <p class="text-lg font-extrabold text-[#253041]">+1 (780) 604-6878</p>
+      </div>
+      <a
+        href="tel:+17806046878"
+        class="bg-[#0052da] px-5 py-2.5 rounded-[5px] hover:bg-[#0041b3] transition-colors"
+        style="font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 600; line-height: 24px; letter-spacing: 1px; color: #fff;"
+      >
+        Call Now
+      </a>
+    </div>
+    <p class="text-xs text-slate-400">Serving Edmonton, St. Albert, Sherwood Park, Spruce Grove, Stony Plain, Beaumont &amp; Leduc.</p>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const form = document.getElementById('whatsapp-booking-form');
+    const dateInput = document.getElementById('booking-date');
+    const errorBox = document.getElementById('booking-error');
+    const errorText = document.getElementById('booking-error-text');
+
+    if (dateInput) {
+      const today = new Date().toISOString().split('T')[0];
+      dateInput.setAttribute('min', today);
+    }
+
+    if (!form) return;
+
+    const showError = (msg, focusEl) => {
+      if (errorBox && errorText) {
+        errorText.textContent = msg;
+        errorBox.classList.remove('hidden');
+      }
+      if (focusEl) focusEl.focus();
+    };
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (errorBox) errorBox.classList.add('hidden');
+
+      const nameEl = document.getElementById('booking-name');
+      const emailEl = document.getElementById('booking-email');
+      const phoneEl = document.getElementById('booking-phone');
+      const serviceEl = document.getElementById('booking-service');
+      const timeEl = document.getElementById('booking-time');
+      const addressEl = document.getElementById('booking-address');
+      const messageEl = document.getElementById('booking-message');
+
+      const name = nameEl?.value.trim() || '';
+      const email = emailEl?.value.trim() || '';
+      const phone = phoneEl?.value.trim() || '';
+      const service = serviceEl?.value.trim() || '';
+      const date = dateInput?.value.trim() || '';
+      const time = timeEl?.value.trim() || '';
+      const address = addressEl?.value.trim() || '';
+      const message = messageEl?.value.trim() || '';
+
+      if (!name) return showError('Please enter your full name.', nameEl);
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return showError('Please enter a valid email address.', emailEl);
+      }
+      if (!phone) return showError('Please enter your contact phone number.', phoneEl);
+      if (!service) return showError('Please select a plumbing service.', serviceEl);
+      if (!date) return showError('Please choose your preferred appointment date.', dateInput);
+      if (!time) return showError('Please choose your preferred appointment time.', timeEl);
+      if (!address) return showError('Please enter your property address.', addressEl);
+      if (!message) return showError('Please enter additional details about your plumbing request.', messageEl);
+
+      const whatsappMessage = [
+        'Hello! I would like to book a plumbing service.',
+        'Name: ' + name,
+        'Phone: ' + phone,
+        'Email: ' + email,
+        'Service Required: ' + service,
+        'Preferred Date: ' + date,
+        'Preferred Time: ' + time,
+        'Property Address: ' + address,
+        'Additional Details: ' + message,
+        'Please contact me to confirm my appointment.'
+      ].join('\n');
+
+      const whatsappUrl = 'https://wa.me/17806046878?text=' + encodeURIComponent(whatsappMessage);
+
+      if (window.self !== window.top) {
+        const waLink = document.createElement('a');
+        waLink.href = whatsappUrl;
+        waLink.target = '_blank';
+        waLink.rel = 'noopener noreferrer';
+        document.body.appendChild(waLink);
+        waLink.click();
+        waLink.remove();
+      } else {
+        window.location.href = whatsappUrl;
+      }
+    });
+  })();
+</script>

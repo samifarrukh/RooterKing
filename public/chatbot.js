@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const chatToggle = document.getElementById('chat-toggle');
+    const chatClose = document.getElementById('chat-close');
     const chatWindow = document.getElementById('chat-window');
     const chatIcon = document.getElementById('chat-icon');
     const closeIcon = document.getElementById('close-icon');
@@ -7,10 +8,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const chatInput = document.getElementById('chat-input');
     const chatMessages = document.getElementById('chat-messages');
 
+    if (!chatToggle || !chatWindow || !chatForm || !chatInput || !chatMessages) return;
+
     let isOpen = false;
 
-    chatToggle.addEventListener('click', () => {
-        isOpen = !isOpen;
+    const setOpen = (open) => {
+        isOpen = open;
         if (isOpen) {
             chatWindow.classList.remove('hidden');
             setTimeout(() => {
@@ -26,40 +29,39 @@ document.addEventListener('DOMContentLoaded', () => {
             chatIcon.classList.remove('hidden');
             closeIcon.classList.add('hidden');
         }
-    });
+    };
+
+    chatToggle.addEventListener('click', () => setOpen(!isOpen));
+    if (chatClose) {
+        chatClose.addEventListener('click', () => setOpen(false));
+    }
 
     const addMessage = (message, isBot = false) => {
         const div = document.createElement('div');
         div.className = isBot ? 'flex gap-2' : 'flex gap-2 justify-end';
-        
-        const contentClass = isBot 
-            ? 'max-w-[80%] bg-white p-3 rounded-2xl rounded-tl-none shadow-sm text-sm text-slate-800 border border-slate-100'
-            : 'max-w-[80%] bg-[#0f172a] p-3 rounded-2xl rounded-tr-none shadow-md text-sm text-white';
 
-        div.innerHTML = `
-            <div class="${contentClass}">
-                ${message}
-            </div>
-        `;
+        const bubble = document.createElement('div');
+        bubble.className = isBot
+            ? 'max-w-[85%] bg-white p-3 rounded-xl rounded-tl-none shadow-sm text-xs text-slate-700 border border-slate-100 leading-relaxed'
+            : 'max-w-[85%] bg-[#0052da] p-3 rounded-xl rounded-tr-none shadow-md text-xs text-white leading-relaxed';
+        bubble.textContent = message;
+
+        div.appendChild(bubble);
         chatMessages.appendChild(div);
         chatMessages.scrollTop = chatMessages.scrollHeight;
     };
 
-    chatForm.addEventListener('submit', async (e) => {
-        e.preventDefault();
-        const message = chatInput.value.trim();
+    const sendMessage = async (message) => {
         if (!message) return;
 
         addMessage(message, false);
-        chatInput.value = '';
 
-        // Add loading indicator
         const loadingId = 'loading-' + Date.now();
         const loadingDiv = document.createElement('div');
         loadingDiv.id = loadingId;
         loadingDiv.className = 'flex gap-2';
         loadingDiv.innerHTML = `
-            <div class="max-w-[80%] bg-white p-3 rounded-2xl rounded-tl-none shadow-sm text-sm text-slate-400 border border-slate-100 italic">
+            <div class="max-w-[85%] bg-white p-3 rounded-xl rounded-tl-none shadow-sm text-xs text-slate-400 border border-slate-100 italic">
                 Thinking...
             </div>
         `;
@@ -73,18 +75,34 @@ document.addEventListener('DOMContentLoaded', () => {
                 body: JSON.stringify({ message })
             });
             const data = await response.json();
-            
-            // Remove loading
-            document.getElementById(loadingId).remove();
+
+            const loader = document.getElementById(loadingId);
+            if (loader) loader.remove();
 
             if (data.reply) {
                 addMessage(data.reply, true);
             } else {
-                addMessage("I'm sorry, I'm having trouble connecting right now. Please try again or call us at +1 780-456-8060.", true);
+                addMessage("I'm sorry, I'm having trouble connecting right now. Please call Rooter King Canada at +1 (780) 604-6878.", true);
             }
         } catch (error) {
-            document.getElementById(loadingId).remove();
-            addMessage(`Oops! I'm having tech issues. <br><br>👉 <a href="/debug-ai" class="text-blue-600 underline font-bold">Check AI Status</a>`, true);
+            const loader = document.getElementById(loadingId);
+            if (loader) loader.remove();
+            addMessage("Unable to reach the assistant right now. For immediate help, please call +1 (780) 604-6878.", true);
         }
+    };
+
+    chatForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const message = chatInput.value.trim();
+        if (!message) return;
+        chatInput.value = '';
+        await sendMessage(message);
+    });
+
+    document.querySelectorAll('.chat-quick-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+            const msg = chip.getAttribute('data-quick-msg');
+            if (msg) sendMessage(msg);
+        });
     });
 });

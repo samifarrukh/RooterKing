@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Rooter King Canada — Plumbing Portfolio Edmonton</title>
+  <meta name="description" content="View completed residential and commercial plumbing projects by Rooter King Canada across Edmonton, St. Albert, Sherwood Park, and surrounding Alberta areas." />
+  <link rel="icon" type="image/jpeg" href="/images/circle2.jpg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Mulish', 'Muli', sans-serif; color: #4c5165; }
+    h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-[#1d2332] antialiased">
+
+  <%- include('partials/navbar') %>
+  <%- include('partials/banner', { bannerTitle: 'Projects' }) %>
+
+  <!-- PROJECTS GALLERY (Screenshot 2 exact layout) -->
+  <section class="py-16 lg:py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <!-- Filter Tabs -->
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-12" id="project-filters">
+        <button type="button" data-filter="all" class="project-filter-btn bg-[#0052da] text-white px-6 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+          All Project
+        </button>
+        <button type="button" data-filter="bathroom" class="project-filter-btn text-[#1d2332] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+          Bathroom
+        </button>
+        <button type="button" data-filter="drain" class="project-filter-btn text-[#1d2332] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+          Drain &amp; Sewer
+        </button>
+        <button type="button" data-filter="kitchen" class="project-filter-btn text-[#1d2332] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+          Kitchen
+        </button>
+        <button type="button" data-filter="water-heater" class="project-filter-btn text-[#1d2332] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
+          Water Heater
+        </button>
+      </div>
+
+      <!-- 3-Column Masonry Gallery -->
+      <div class="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
+        <% projects.forEach((proj, idx) => { %>
+          <div
+            class="project-item break-inside-avoid relative group overflow-hidden rounded-[6px] shadow-sm cursor-pointer"
+            data-category="<%= proj.category %>"
+            onclick="openLightbox('<%= proj.image %>', '<%= proj.title %> — <%= proj.location %>')"
+          >
+            <img
+              src="<%= proj.image %>"
+              alt="<%= proj.title %>"
+              class="w-full <%= idx % 3 === 0 ? 'h-80' : (idx % 3 === 1 ? 'h-56' : 'h-72') %> object-cover group-hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-[#1d2332]/85 via-[#1d2332]/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5 text-white">
+              <span class="text-[11px] font-bold uppercase tracking-widest text-[#3b82f6] mb-1"><%= proj.location %></span>
+              <h2 class="text-base font-bold"><%= proj.title %></h2>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div id="project-lightbox" class="hidden fixed inset-0 z-[70] bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target===this)this.classList.add('hidden')">
+    <div class="max-w-3xl w-full bg-white rounded-[8px] overflow-hidden shadow-2xl relative">
+      <button type="button" onclick="document.getElementById('project-lightbox').classList.add('hidden')" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 text-white flex items-center justify-center hover:bg-black cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[70vh] object-contain bg-slate-900" />
+      <div class="p-4 flex items-center justify-between">
+        <p id="lightbox-caption" class="font-bold text-sm text-[#1d2332]"></p>
+        <a href="/contact" class="bg-[#0052da] text-white text-xs font-semibold px-4 py-2 rounded-[4px] hover:bg-[#0041b3]">Request Similar Work</a>
+      </div>
+    </div>
+  </div>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/chatbot') %>
+
+  <script>
+    document.querySelectorAll('.project-filter-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.project-filter-btn').forEach((b) => {
+          b.classList.remove('bg-[#0052da]', 'text-white');
+          b.classList.add('text-[#1d2332]');
+        });
+        btn.classList.add('bg-[#0052da]', 'text-white');
+        btn.classList.remove('text-[#1d2332]');
+
+        document.querySelectorAll('.project-item').forEach((item) => {
+          const cat = item.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    function openLightbox(src, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('project-lightbox').classList.remove('hidden');
+    }
+  </script>
+</body>
+</html>
