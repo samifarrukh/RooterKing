@@ -138,29 +138,17 @@
     </div>
   </section>
 
-  <!-- TESTIMONIALS -->
+  <!-- GOOGLE REVIEWS -->
   <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-14">
+      <div class="text-center max-w-2xl mx-auto mb-12">
         <h2 class="text-3xl sm:text-4xl font-extrabold text-[#1d2332] mb-3">What People's Say</h2>
         <p class="text-[#64748b] text-sm sm:text-[15px]">
-          Trusted by homeowners across Greater Edmonton for timely and reliable plumbing repairs.
+          Verified Google reviews from homeowners across Greater Edmonton who rely on Rooter King Canada.
         </p>
       </div>
-      <div class="grid md:grid-cols-3 gap-7">
-        <% reviews.forEach(review => { %>
-          <div class="bg-[#f4f7fc] p-8 rounded-[6px] flex flex-col justify-between">
-            <p class="text-sm text-[#475569] leading-relaxed mb-8">"<%= review.quote %>"</p>
-            <div class="flex items-center gap-4">
-              <img src="<%= review.avatar %>" alt="<%= review.name %>" class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-sm" loading="lazy" />
-              <div>
-                <h4 class="font-bold text-sm text-[#1d2332]"><%= review.name %></h4>
-                <p class="text-xs text-[#64748b]"><%= review.role %></p>
-              </div>
-            </div>
-          </div>
-        <% }) %>
-      </div>
+      <div class="sk-ww-google-reviews" data-embed-id="25734891"></div>
+      <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
     </div>
   </section>
 

@@ -189,7 +189,7 @@
     </div>
   </section>
 
-  <!-- 4. CUSTOMER REVIEWS SECTION (#E22B29 RED STARS, NO YELLOW) -->
+  <!-- 4. GOOGLE REVIEWS SECTION (SOCIABLEKIT LIVE EMBED) -->
   <section class="py-14 sm:py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6">
       <div class="text-center max-w-2xl mx-auto mb-10">
@@ -200,55 +200,12 @@
           Trusted Across the Edmonton Region
         </h2>
         <p class="text-sm sm:text-base text-[#64748b]">
-          Read genuine 5-star customer reviews for Rooter King Canada.
+          Read genuine Google customer reviews for Rooter King Canada.
         </p>
       </div>
 
-      <!-- Rating Summary Strip -->
-      <div class="max-w-4xl mx-auto bg-[#f8fafc] border border-slate-200/80 rounded-[8px] px-5 sm:px-7 py-4 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <div class="flex items-center gap-3">
-          <span class="text-xl font-extrabold text-[#1d2332]">5.0</span>
-          <div class="flex items-center gap-1 text-[#E22B29] text-sm">
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-            <i class="fa-solid fa-star"></i>
-          </div>
-          <span class="text-xs sm:text-sm text-[#4c5165] font-medium">Verified Local Customer Rating</span>
-        </div>
-        <a
-          href="#booking-section"
-          class="bg-[#0052da] hover:bg-[#0041b3] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
-        >
-          Book Service Today
-        </a>
-      </div>
-
-      <!-- 3 Review Cards -->
-      <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
-        <% reviews.forEach(function(rev) { %>
-          <div class="bg-[#f8fafc] border border-slate-200/80 rounded-[8px] p-6 flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-[#E22B29] text-xs mb-3">
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-                <i class="fa-solid fa-star"></i>
-              </div>
-              <p class="text-sm text-[#4c5165] leading-relaxed mb-5">"<%= rev.quote %>"</p>
-            </div>
-            <div class="flex items-center gap-3 pt-4 border-t border-slate-200/70">
-              <img src="<%= rev.avatar %>" alt="<%= rev.name %>" class="w-10 h-10 rounded-full object-cover" loading="lazy" />
-              <div>
-                <p class="text-sm font-bold text-[#1d2332]"><%= rev.name %></p>
-                <p class="text-xs text-[#64748b]"><%= rev.role %></p>
-              </div>
-            </div>
-          </div>
-        <% }) %>
-      </div>
+      <div class="sk-ww-google-reviews" data-embed-id="25734891"></div>
+      <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
     </div>
   </section>
 

@@ -449,48 +449,18 @@
     <!-- 7. ONLINE BOOKING SPLIT SECTION -->
     <%- include('partials/booking-section') %>
 
-    <!-- 9. WHAT PEOPLE'S SAY (SPEECH BUBBLE TESTIMONIALS - SCREENSHOT 12) -->
+    <!-- 9. GOOGLE REVIEWS (SOCIABLEKIT LIVE EMBED) -->
     <section class="py-20 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
           <h2 class="rk-heading">What People's Say</h2>
           <p class="rk-paragraph">
-            Verified feedback from Edmonton homeowners who trust Rooter King Canada for fast, upfront plumbing repairs.
+            Verified Google reviews from Edmonton homeowners who trust Rooter King Canada for fast, upfront plumbing repairs.
           </p>
         </div>
 
-        <div class="grid md:grid-cols-3 gap-8">
-          <% reviews.forEach(review => { %>
-            <div class="flex flex-col">
-              <!-- Speech Bubble Card -->
-              <div class="relative bg-[#f4f7fc] p-9 rounded-[4px] mb-6 flex-1">
-                <!-- Subtle Watermark Quote Icon -->
-                <div class="absolute inset-0 flex items-center justify-center pointer-events-none select-none" aria-hidden="true">
-                  <i class="fa-solid fa-quote-right text-[90px] text-[#0052da]/[0.06]"></i>
-                </div>
-                <p class="rk-paragraph relative z-10">
-                  "<%= review.quote %>"
-                </p>
-                <!-- Speech Bubble Triangle Pointer -->
-                <div class="w-0 h-0 border-l-[12px] border-l-transparent border-r-[12px] border-r-transparent border-t-[14px] border-t-[#f4f7fc] absolute -bottom-3.5 left-10"></div>
-              </div>
-
-              <!-- Customer Avatar + Name -->
-              <div class="flex items-center gap-4 pl-4">
-                <img
-                  src="<%= review.avatar %>"
-                  alt="<%= review.name %>"
-                  class="w-14 h-14 rounded-full object-cover border-2 border-slate-100 shadow-sm shrink-0"
-                  loading="lazy"
-                />
-                <div>
-                  <h4 class="font-bold text-lg text-[#253041]" style="font-family: 'Manrope', sans-serif;"><%= review.name %></h4>
-                  <p class="text-xs text-[#4c5165]"><%= review.role %></p>
-                </div>
-              </div>
-            </div>
-          <% }) %>
-        </div>
+        <div class="sk-ww-google-reviews" data-embed-id="25734891"></div>
+        <script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>
       </div>
     </section>
 

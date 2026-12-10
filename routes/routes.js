@@ -114,27 +114,6 @@ const TEAM_MEMBERS = [
   { name: "Alex Kowalski", role: "Residential Service Plumber", image: "/images/u2.jpeg" }
 ];
 
-const REVIEWS_LIST = [
-  {
-    name: "Chamili Laskar",
-    role: "Edmonton Homeowner",
-    quote: "I had my hot water tank removed and a new one installed a few days ago. The job was done quite carefully and neatly. Reasonable price!",
-    avatar: "/images/project1.jpg"
-  },
-  {
-    name: "Sajjad Khandker",
-    role: "Edmonton Homeowner",
-    quote: "Excellent plumbing service and reasonable price. Setup the bathroom vanity with basin and unclogged the drainage pipe of my house.",
-    avatar: "/images/bathroom-install.jpg"
-  },
-  {
-    name: "Jebin Thomas",
-    role: "Edmonton Customer",
-    quote: "Excellent and timely service, will recommend Rooter King Canada to everyone who ever wants a plumbing related job done right.",
-    avatar: "/images/sink.jpeg"
-  }
-];
-
 const BLOG_POSTS = [
   {
     date: "14 November, 2026",
@@ -473,7 +452,6 @@ router.get("/", (req, res) => {
     services: SERVICES_CATALOG,
     projects: PROJECTS_CATALOG,
     team: TEAM_MEMBERS,
-    reviews: REVIEWS_LIST,
     blogs: BLOG_POSTS,
     success,
     message: "We received your request! Thanks.",
@@ -488,7 +466,6 @@ router.get("/about", (req, res) => {
   res.render("about", {
     title: "About Us | Rooter King Canada",
     team: TEAM_MEMBERS,
-    reviews: REVIEWS_LIST,
   });
 });
 
@@ -535,7 +512,6 @@ router.get("/service-areas/:slug", (req, res) => {
     area,
     allAreas: SERVICE_AREAS,
     services: SERVICES_CATALOG,
-    reviews: REVIEWS_LIST,
   });
 });
 
