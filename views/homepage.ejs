@@ -84,11 +84,11 @@
           />
 
           <div class="relative z-10 w-full px-5 sm:px-12 lg:pl-[11%] xl:pl-[12%] lg:pr-12 pt-12 pb-24 sm:py-16 lg:py-20">
-            <div class="max-w-[560px] space-y-5 sm:space-y-6 drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)] lg:drop-shadow-none">
-              <h1 class="text-white text-[30px] sm:text-4xl lg:text-[42px] font-extrabold leading-[1.15] tracking-tight" style="font-family: 'Manrope', sans-serif;">
+            <div class="w-full sm:max-w-[560px] space-y-5 sm:space-y-6 drop-shadow-[0_1px_2px_rgba(0,0,0,0.2)] lg:drop-shadow-none">
+              <h1 class="max-w-[320px] sm:max-w-none text-white text-[26px] sm:text-4xl lg:text-[42px] font-bold sm:font-extrabold leading-[1.18] tracking-tight" style="font-family: 'Manrope', sans-serif;">
                 Trusted<br />
-                Residential &amp; Commercial<br />
-                Plumbing Solutions in Edmonton.
+                Residential &amp;<br class="sm:hidden" /> Commercial<br />
+                Plumbing<br class="sm:hidden" /> Solutions in<br class="sm:hidden" /> Edmonton and area.
               </h1>
 
               <ul class="space-y-2.5 sm:space-y-3 pt-0.5" style="font-family: 'Mulish', 'Muli', sans-serif;">
@@ -106,20 +106,20 @@
                 </li>
               </ul>
 
-              <div class="pt-2 sm:pt-3 flex flex-wrap items-center gap-3 sm:gap-4">
+              <div class="pt-2 sm:pt-3 flex flex-nowrap items-center gap-2.5 sm:gap-4">
                 <a
                   href="/contact"
-                  class="inline-flex items-center justify-center bg-[#E22B29] hover:bg-[#c5201e] text-white px-7 py-3 sm:px-9 sm:py-3.5 rounded-full shadow-lg transition-all text-sm sm:text-base font-semibold tracking-wide"
+                  class="inline-flex items-center justify-center bg-[#E22B29] hover:bg-[#c5201e] text-white px-5 py-2.5 sm:px-9 sm:py-3.5 rounded-full shadow-lg transition-all text-[13px] sm:text-base font-semibold tracking-wide whitespace-nowrap shrink-0"
                   style="font-family: 'Manrope', sans-serif;"
                 >
                   Contact us
                 </a>
                 <a
                   href="tel:+17806046878"
-                  class="inline-flex items-center gap-2 text-white bg-[#09285b] hover:bg-[#0d3577] font-semibold text-xs sm:text-sm px-5 py-3 sm:px-6 sm:py-3.5 rounded-full shadow-lg transition-colors"
+                  class="inline-flex items-center gap-1.5 sm:gap-2 text-white bg-[#09285b] hover:bg-[#0d3577] font-semibold text-[12px] sm:text-sm px-3.5 py-2.5 sm:px-6 sm:py-3.5 rounded-full shadow-lg transition-colors whitespace-nowrap shrink-0"
                   style="font-family: 'Manrope', sans-serif;"
                 >
-                  <i class="fa-solid fa-phone text-[#E22B29] bg-white rounded-full w-5 h-5 flex items-center justify-center text-[10px]"></i>
+                  <i class="fa-solid fa-phone text-[#E22B29] bg-white rounded-full w-4 h-4 sm:w-5 sm:h-5 flex items-center justify-center text-[9px] sm:text-[10px] shrink-0"></i>
                   <span>+1 (780) 604-6878</span>
                 </a>
               </div>
@@ -128,14 +128,23 @@
         </div>
 
         <!-- Overlapping #E22B29 Red Quote Card -->
-        <div class="relative z-20 -mt-12 px-5 sm:px-8 lg:px-0 mx-auto max-w-md lg:max-w-[330px] lg:mt-0 lg:absolute lg:-bottom-14 lg:right-[11%] xl:right-[12%]">
-          <div class="bg-[#E22B29] text-white rounded-[20px] sm:rounded-[22px] px-6 pt-8 pb-6 sm:px-7 sm:pt-10 sm:pb-8 shadow-[0_20px_50px_rgba(226,43,41,0.32)] relative">
+        <div class="relative z-20 -mt-12 px-5 sm:px-8 lg:px-0 mx-auto max-w-md lg:max-w-[365px] lg:mt-0 lg:absolute lg:-bottom-14 lg:right-[10%] xl:right-[11%]">
+          <div class="bg-[#E22B29] text-white rounded-[20px] sm:rounded-[22px] px-6 pt-8 pb-6 sm:px-7 sm:pt-9 sm:pb-7 shadow-[0_20px_50px_rgba(226,43,41,0.32)] relative">
             <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#b81d1b] text-white flex items-center justify-center shadow-md absolute -top-5 left-6 sm:left-7">
               <i class="fa-solid fa-quote-left text-sm sm:text-base"></i>
             </div>
-            <p class="text-white/95 text-[13.5px] sm:text-[14.5px] leading-[1.6] sm:leading-[1.7] font-normal" style="font-family: 'Mulish', 'Muli', sans-serif;">
+            <p class="text-white/95 text-[13.5px] sm:text-[14.5px] leading-[1.6] sm:leading-[1.65] font-normal" style="font-family: 'Mulish', 'Muli', sans-serif;">
               Reliable and efficient, our Edmonton team always strives for excellence. We focus on delivering top-notch results, ensuring satisfaction with every project. Your needs are our priority.
             </p>
+            <div class="mt-3.5 pt-3 border-t border-white/25">
+              <p class="text-[11px] font-bold uppercase tracking-[0.14em] text-white/90 mb-1 flex items-center gap-1.5" style="font-family: 'Manrope', sans-serif;">
+                <i class="fa-solid fa-location-dot text-xs"></i>
+                <span>Service Areas</span>
+              </p>
+              <p class="text-white text-[12px] sm:text-[12.5px] font-bold leading-relaxed uppercase tracking-wide" style="font-family: 'Manrope', sans-serif;">
+                Edmonton &bull; Sherwood Park &bull; St. Albert &bull; Leduc &bull; Spruce Grove &bull; Stony Plain
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -301,45 +310,45 @@
           </div>
         </div>
 
-        <!-- Right 2x2 Stats Grid -->
-        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-10">
-          <div class="flex items-center gap-5">
-            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
-              <i class="fa-solid fa-faucet-drip text-4xl"></i>
+        <!-- Right 2x2 Stats Grid (2 columns x 2 rows on mobile & desktop) -->
+        <div class="lg:col-span-7 grid grid-cols-2 gap-6 sm:gap-10">
+          <div class="flex items-center gap-3 sm:gap-5">
+            <div class="w-11 h-11 sm:w-16 sm:h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-faucet-drip text-2xl sm:text-4xl"></i>
             </div>
             <div>
-              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">250+</p>
-              <p class="text-sm text-blue-100">Running &amp; Done Projects</p>
+              <p class="text-2xl sm:text-4xl font-extrabold leading-none mb-1 sm:mb-1.5" style="font-family: 'Manrope', sans-serif;">250+</p>
+              <p class="text-xs sm:text-sm text-blue-100 leading-tight">Running &amp; Done Projects</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-5">
-            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
-              <i class="fa-solid fa-user-tie text-4xl"></i>
+          <div class="flex items-center gap-3 sm:gap-5">
+            <div class="w-11 h-11 sm:w-16 sm:h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-user-tie text-2xl sm:text-4xl"></i>
             </div>
             <div>
-              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">25+</p>
-              <p class="text-sm text-blue-100">Years Experience</p>
+              <p class="text-2xl sm:text-4xl font-extrabold leading-none mb-1 sm:mb-1.5" style="font-family: 'Manrope', sans-serif;">25+</p>
+              <p class="text-xs sm:text-sm text-blue-100 leading-tight">Years Experience</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-5">
-            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
-              <i class="fa-solid fa-sink text-4xl"></i>
+          <div class="flex items-center gap-3 sm:gap-5">
+            <div class="w-11 h-11 sm:w-16 sm:h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-sink text-2xl sm:text-4xl"></i>
             </div>
             <div>
-              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">15K+</p>
-              <p class="text-sm text-blue-100">Happy Clients</p>
+              <p class="text-2xl sm:text-4xl font-extrabold leading-none mb-1 sm:mb-1.5" style="font-family: 'Manrope', sans-serif;">15K+</p>
+              <p class="text-xs sm:text-sm text-blue-100 leading-tight">Happy Clients</p>
             </div>
           </div>
 
-          <div class="flex items-center gap-5">
-            <div class="w-16 h-16 flex items-center justify-center shrink-0 text-white">
-              <i class="fa-solid fa-screwdriver-wrench text-4xl"></i>
+          <div class="flex items-center gap-3 sm:gap-5">
+            <div class="w-11 h-11 sm:w-16 sm:h-16 flex items-center justify-center shrink-0 text-white">
+              <i class="fa-solid fa-screwdriver-wrench text-2xl sm:text-4xl"></i>
             </div>
             <div>
-              <p class="text-4xl font-extrabold leading-none mb-1.5" style="font-family: 'Manrope', sans-serif;">24/7</p>
-              <p class="text-sm text-blue-100">Emergency Dispatch</p>
+              <p class="text-2xl sm:text-4xl font-extrabold leading-none mb-1 sm:mb-1.5" style="font-family: 'Manrope', sans-serif;">24/7</p>
+              <p class="text-xs sm:text-sm text-blue-100 leading-tight">Emergency Dispatch</p>
             </div>
           </div>
         </div>
@@ -349,33 +358,14 @@
     <!-- 6. OUR LATEST PROJECT (EXACT 3-COLUMN STAGGERED MASONRY GRID) -->
     <section class="py-20 lg:py-24 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
           <h2 class="rk-heading">Our Latest Project</h2>
           <p class="rk-paragraph">
             Real plumbing installations, drain cleaning, and water heater projects completed by Rooter King Canada across Edmonton.
           </p>
         </div>
 
-        <!-- Filter Tabs -->
-        <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 mb-12" id="project-filters" style="font-family: 'Manrope', sans-serif;">
-          <button type="button" data-filter="all" class="project-filter-btn bg-[#0052da] text-white px-7 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
-            All Project
-          </button>
-          <button type="button" data-filter="bathroom" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
-            Bathroom
-          </button>
-          <button type="button" data-filter="drain" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
-            Drain &amp; Sewer
-          </button>
-          <button type="button" data-filter="kitchen" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
-            Kitchen
-          </button>
-          <button type="button" data-filter="water-heater" class="project-filter-btn text-[#253041] hover:text-[#0052da] px-5 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider transition-all cursor-pointer">
-            Water Heater
-          </button>
-        </div>
-
-        <!-- Exact 3-column staggered masonry layout (sharp corners like Screenshots 7 & 8) -->
+        <!-- Exact 3-column staggered masonry layout (sharp corners) -->
         <%
           const col1 = [projects[0], projects[2], projects[6]].filter(Boolean);
           const col2 = [projects[1], projects[3], projects[5]].filter(Boolean);
@@ -451,38 +441,7 @@
       </div>
     </section>
 
-    <!-- 7. DEDICATED MEMBER (4-COLUMN TEAM) -->
-    <section class="py-20 lg:py-24 bg-[#f5f8fd]">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6">
-        <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
-          <h2 class="rk-heading">Dedicated Member</h2>
-          <p class="rk-paragraph">
-            Our licensed Edmonton plumbers and drain specialists bring certified skill and courteous service to every home.
-          </p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
-          <% team.forEach(member => { %>
-            <div class="bg-white rounded-[16px] overflow-hidden shadow-[0_10px_35px_rgba(37,48,65,0.05)] hover:-translate-y-1.5 transition-all duration-300 group">
-              <div class="h-60 overflow-hidden rounded-[16px]">
-                <img
-                  src="<%= member.image %>"
-                  alt="<%= member.name %>"
-                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  loading="lazy"
-                />
-              </div>
-              <div class="px-6 py-6">
-                <h3 class="text-xl font-bold text-[#253041] mb-1" style="font-family: 'Manrope', sans-serif;"><%= member.name %></h3>
-                <p class="text-sm text-[#4c5165]"><%= member.role %></p>
-              </div>
-            </div>
-          <% }) %>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. ONLINE BOOKING SPLIT SECTION -->
+    <!-- 7. ONLINE BOOKING SPLIT SECTION -->
     <%- include('partials/booking-section') %>
 
     <!-- 9. WHAT PEOPLE'S SAY (SPEECH BUBBLE TESTIMONIALS - SCREENSHOT 12) -->
@@ -620,27 +579,6 @@
   <%- include('partials/chatbot') %>
 
   <script>
-    document.querySelectorAll('.project-filter-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const filter = btn.getAttribute('data-filter');
-        document.querySelectorAll('.project-filter-btn').forEach((b) => {
-          b.classList.remove('bg-[#0052da]', 'text-white');
-          b.classList.add('text-[#253041]');
-        });
-        btn.classList.add('bg-[#0052da]', 'text-white');
-        btn.classList.remove('text-[#253041]');
-
-        document.querySelectorAll('.project-item').forEach((item) => {
-          const cat = item.getAttribute('data-category');
-          if (filter === 'all' || cat === filter) {
-            item.classList.remove('hidden');
-          } else {
-            item.classList.add('hidden');
-          }
-        });
-      });
-    });
-
     function openLightbox(src, caption) {
       document.getElementById('lightbox-img').src = src;
       document.getElementById('lightbox-caption').textContent = caption;

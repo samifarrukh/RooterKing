@@ -97,68 +97,43 @@
           </div>
         </div>
       </div>
-      <div class="lg:col-span-7 grid sm:grid-cols-2 gap-8">
-        <div class="flex items-center gap-5">
-          <div class="w-14 h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-faucet-drip text-2xl"></i>
+      <div class="lg:col-span-7 grid grid-cols-2 gap-6 sm:gap-8">
+        <div class="flex items-center gap-3 sm:gap-5">
+          <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-faucet-drip text-lg sm:text-2xl"></i>
           </div>
           <div>
-            <p class="text-3xl font-extrabold">250+</p>
+            <p class="text-2xl sm:text-3xl font-extrabold">250+</p>
             <p class="text-xs text-blue-100">Completed Projects</p>
           </div>
         </div>
-        <div class="flex items-center gap-5">
-          <div class="w-14 h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-users-gear text-2xl"></i>
+        <div class="flex items-center gap-3 sm:gap-5">
+          <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-users-gear text-lg sm:text-2xl"></i>
           </div>
           <div>
-            <p class="text-3xl font-extrabold">25+</p>
+            <p class="text-2xl sm:text-3xl font-extrabold">25+</p>
             <p class="text-xs text-blue-100">Years Experience</p>
           </div>
         </div>
-        <div class="flex items-center gap-5">
-          <div class="w-14 h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-face-smile text-2xl"></i>
+        <div class="flex items-center gap-3 sm:gap-5">
+          <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-face-smile text-lg sm:text-2xl"></i>
           </div>
           <div>
-            <p class="text-3xl font-extrabold">15K+</p>
+            <p class="text-2xl sm:text-3xl font-extrabold">15K+</p>
             <p class="text-xs text-blue-100">Happy Clients</p>
           </div>
         </div>
-        <div class="flex items-center gap-5">
-          <div class="w-14 h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
-            <i class="fa-solid fa-award text-2xl"></i>
+        <div class="flex items-center gap-3 sm:gap-5">
+          <div class="w-11 h-11 sm:w-14 sm:h-14 rounded-full border border-white/25 flex items-center justify-center shrink-0">
+            <i class="fa-solid fa-award text-lg sm:text-2xl"></i>
           </div>
           <div>
-            <p class="text-3xl font-extrabold">24/7</p>
+            <p class="text-2xl sm:text-3xl font-extrabold">24/7</p>
             <p class="text-xs text-blue-100">Emergency Service</p>
           </div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DEDICATED MEMBER -->
-  <section class="py-20 bg-[#f4f7fc]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6">
-      <div class="text-center max-w-2xl mx-auto mb-14">
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-[#1d2332] mb-3">Dedicated Member</h2>
-        <p class="text-[#64748b] text-sm sm:text-[15px]">
-          Meet our experienced Edmonton plumbing and drain specialists dedicated to quality workmanship.
-        </p>
-      </div>
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7">
-        <% team.forEach(member => { %>
-          <div class="bg-white rounded-[10px] overflow-hidden shadow-sm hover:-translate-y-1.5 transition-all duration-300">
-            <div class="h-64 overflow-hidden">
-              <img src="<%= member.image %>" alt="<%= member.name %>" class="w-full h-full object-cover" loading="lazy" />
-            </div>
-            <div class="p-6">
-              <h3 class="text-lg font-bold text-[#1d2332] mb-1"><%= member.name %></h3>
-              <p class="text-xs text-[#64748b]"><%= member.role %></p>
-            </div>
-          </div>
-        <% }) %>
       </div>
     </div>
   </section>
