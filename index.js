@@ -1,5 +1,5 @@
 import { configDotenv } from "dotenv";
-configDotenv();
+configDotenv({ quiet: true });
 
 import express from "express";
 import path from "path";
@@ -27,7 +27,9 @@ app.use(express.json());
 app.use("/", router);
 
 /* ---------------- SERVER ---------------- */
-const PORT = Number(process.env.PORT) || 3000;
+const envPort = Number(process.env.PORT);
+const nginxPort = Number(process.env.NGINX_PORT);
+const PORT = envPort && envPort !== nginxPort ? envPort : 3000;
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`Server running on http://0.0.0.0:${PORT}`);
 });

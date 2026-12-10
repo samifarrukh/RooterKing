@@ -162,6 +162,273 @@ const BLOG_POSTS = [
   }
 ];
 
+const SERVICE_AREAS = [
+  {
+    slug: "edmonton",
+    city: "Edmonton",
+    name: "Edmonton, AB",
+    heroDesc: "Rooter King Canada provides reliable plumbing, heating and sewer drain services across Edmonton and surrounding areas. Fast 24/7 dispatch.",
+    intro1: "Rooter King Canada is locally owned and operated, committed to serving our neighbours in Edmonton and surrounding communities with honest quotes and careful workmanship.",
+    intro2: "Whether your central Edmonton bungalow needs main sewer rooter clearing and camera inspection, or your South, West, North, or East Edmonton home needs a hot water tank replacement, kitchen faucet install, or sump pump check, our team is ready 24 Hours / 7 Days a Week.",
+    challenges: [
+      {
+        title: "Freeze-Thaw Pipe Leaks",
+        desc: "Extreme Edmonton winter cold snaps stress exposed garage, basement, and exterior hose-bib lines."
+      },
+      {
+        title: "Mature Neighbourhood Sewer Roots",
+        desc: "Established Edmonton districts often have tree roots entering older main sewer lines—requiring rooter clearing and camera checks."
+      },
+      {
+        title: "Spring Thaw Sump Readiness",
+        desc: "Rapid spring snowmelt puts heavy load on basement sump pumps and floor drains across low-lying lots."
+      }
+    ],
+    communities: [
+      "Downtown, Oliver & Glenora",
+      "Garneau, Strathcona & Bonnie Doon",
+      "Mill Woods, Summerside & Ellerslie",
+      "Terwillegar, Riverbend & Windermere",
+      "Westmount, Jasper Place & Callingwood",
+      "Clareview, Castle Downs & Londonderry"
+    ],
+    faqs: [
+      {
+        q: "Which quadrants of Edmonton does Rooter King Canada serve?",
+        a: "We serve all Edmonton quadrants—North, South, East, West, and Central—along with St. Albert, Sherwood Park, Leduc, Spruce Grove, and Stony Plain."
+      },
+      {
+        q: "Do you handle both 24/7 emergencies and routine fixture installs in Edmonton?",
+        a: "Yes. From burst pipes, overflowing toilets, and backed-up main sewers at 2 AM to scheduled faucet upgrades and hot water tank replacements, our trucks are stocked 24/7."
+      },
+      {
+        q: "What is your typical emergency response time in Edmonton?",
+        a: "For urgent leaks, no-heat water tanks, or active sewer backups, we dispatch local Edmonton plumbers rapidly—often arriving within 30 to 60 minutes."
+      }
+    ]
+  },
+  {
+    slug: "st-albert",
+    city: "St. Albert",
+    name: "St. Albert, AB",
+    heroDesc: "Rooter King Canada provides fast, dependable plumbing, drain cleaning, and hot water tank services throughout St. Albert, AB.",
+    intro1: "Homeowners and businesses across St. Albert rely on Rooter King Canada for upfront pricing, clean job sites, and licensed Alberta plumbers who get the job done right the first time.",
+    intro2: "From heritage properties near the Sturgeon River to modern two-storey homes in Erin Ridge and Jensen Lakes, our service trucks arrive fully equipped for drain clearing, water line repair, and water heater service 24/7.",
+    challenges: [
+      {
+        title: "Sturgeon Valley Root Intrusion",
+        desc: "Mature tree canopies in older St. Albert neighbourhoods frequently grow into aging clay or cast-iron main sewer lines."
+      },
+      {
+        title: "Winter Frozen Supply & Exterior Bibs",
+        desc: "Sub-zero Alberta cold fronts can split unprotected garage water lines, crawlspace piping, and outdoor hose bibbs."
+      },
+      {
+        title: "Sump Pump & Backwater Protection",
+        desc: "Spring runoff makes dependable battery-backed sump pumps and clean backwater valves essential for finished basements."
+      }
+    ],
+    communities: [
+      "Grandin, Mission & Braeside",
+      "Erin Ridge & Erin Ridge North",
+      "Oakmont & Riverside",
+      "Deer Ridge, Lacombe Park & Heritage Lakes",
+      "Akinsdale, Forest Lawn & Woodlands",
+      "Jensen Lakes & Sturgeon Heights"
+    ],
+    faqs: [
+      {
+        q: "Do you charge extra travel fees for St. Albert service calls?",
+        a: "No hidden travel surprises—our plumbers operate daily across North Edmonton and St. Albert with clear, upfront pricing before work begins."
+      },
+      {
+        q: "Can you camera-inspect main sewer lines in older St. Albert homes?",
+        a: "Yes, we bring HD SeeSnake sewer cameras and heavy-duty augers to locate tree roots, offsets, or buildup and clear the full pipe diameter."
+      },
+      {
+        q: "Do you replace hot water tanks same-day in St. Albert?",
+        a: "Yes, we stock standard gas, power-vent, and electric water heaters locally so most St. Albert replacements are completed the same day."
+      }
+    ]
+  },
+  {
+    slug: "sherwood-park",
+    city: "Sherwood Park",
+    name: "Sherwood Park, AB",
+    heroDesc: "Rooter King Canada delivers 24/7 emergency plumbing, drain cleaning, and water heater services across Sherwood Park and Strathcona County.",
+    intro1: "Whether you have a sudden basement leak, a failing hot water tank, or a slow main floor drain in Sherwood Park, Rooter King Canada provides rapid dispatch and lasting repairs.",
+    intro2: "Our licensed technicians know the plumbing layouts of both established Sherwood Park neighbourhoods like Glen Allan and newer communities like Emerald Hills and Summerwood—available 24 Hours / 7 Days a Week.",
+    challenges: [
+      {
+        title: "Poly-B & Aging Copper Leaks",
+        desc: "Many homes built in the 1980s and 1990s in Sherwood Park benefit from targeted PEX repiping and shut-off valve upgrades."
+      },
+      {
+        title: "High-Efficiency Hot Water Upgrades",
+        desc: "Replacing aging tanks or upgrading to tankless water heaters keeps hot water flowing reliably for busy family households."
+      },
+      {
+        title: "Basement Suite & Floor Drain Care",
+        desc: "Hydro-jetting, auger clearing, and sump pump testing protect finished Sherwood Park basements from unexpected water damage."
+      }
+    ],
+    communities: [
+      "Glen Allan, Broadmoor & Mills Haven",
+      "Heritage Hills, Nottingham & Lakeland Ridge",
+      "Emerald Hills, Summerwood & Aspen Trails",
+      "Davidson Creek, Clarkdale Meadows & Regency Park",
+      "Foxboro, Woodbridge Farms & Chelsea",
+      "Salisbury Village & Cambrian"
+    ],
+    faqs: [
+      {
+        q: "How fast can a plumber reach Sherwood Park for an emergency?",
+        a: "We maintain 24/7 dispatch coverage across East Edmonton and Sherwood Park, typically arriving within 30 to 60 minutes for urgent leaks or backups."
+      },
+      {
+        q: "Do you service both residential homes and Sherwood Park businesses?",
+        a: "Yes, we handle residential plumbing, commercial washrooms, grease-prone kitchen drains, and hot water systems across Strathcona County."
+      },
+      {
+        q: "Can you replace poly-B plumbing or faulty main shut-off valves?",
+        a: "Yes, our licensed plumbers replace failing gate valves with quarter-turn ball valves and upgrade vulnerable supply lines cleanly."
+      }
+    ]
+  },
+  {
+    slug: "leduc",
+    city: "Leduc",
+    name: "Leduc, AB",
+    heroDesc: "Rooter King Canada offers trusted 24/7 plumbing, sewer drain clearing, and water heater repairs in Leduc and surrounding commercial parks.",
+    intro1: "From family homes in Southfork and Black Stone to commercial properties near Nisku and Leduc Business Park, Rooter King Canada brings fast diagnostics and honest plumbing solutions.",
+    intro2: "Our experienced crew arrives prepared for emergency burst pipes, stubborn main sewer blockages, sump pump installations, and same-day water heater replacements across Leduc.",
+    challenges: [
+      {
+        title: "Sump Pumps & Backwater Valves",
+        desc: "Protecting lower-level living spaces during heavy Alberta storms and spring snowmelt starts with reliable sump and check-valve setups."
+      },
+      {
+        title: "Cold-Weather Freeze Protection",
+        desc: "Wind-exposed perimeter walls and garages in Leduc often experience frozen supply lines that need safe thawing and insulation."
+      },
+      {
+        title: "Commercial & Drain Blockages",
+        desc: "High-pressure hydro-jetting and camera inspections clear grease, scale, and debris quickly with minimal downtime."
+      }
+    ],
+    communities: [
+      "Corinthia Park, Deer Valley & Caledonia",
+      "Southfork, Meadowview & Robinson",
+      "Black Stone, Woodbend & Tribute",
+      "Bridgeport, Suntree & West Haven",
+      "Linsford Park, Alexandra Park & Willow Park",
+      "Nisku & Leduc Business Park"
+    ],
+    faqs: [
+      {
+        q: "Do you provide 24/7 emergency plumbing in Leduc, AB?",
+        a: "Yes, our emergency dispatch line is answered 24 hours a day for Leduc homes, townhouses, and commercial sites."
+      },
+      {
+        q: "Can you install a backup sump pump or backwater valve in Leduc?",
+        a: "Yes, we install, test, and replace primary sump pumps, battery backup pumps, and code-compliant backwater valves."
+      },
+      {
+        q: "How do I book a Leduc plumber quickly?",
+        a: "Call +1 (780) 604-6878 anytime or submit our quick booking form below to connect directly with our team on WhatsApp."
+      }
+    ]
+  },
+  {
+    slug: "spruce-grove",
+    city: "Spruce Grove",
+    name: "Spruce Grove, AB",
+    heroDesc: "Rooter King Canada provides reliable 24/7 plumbing repairs, drain cleaning, and hot water tank services throughout Spruce Grove, AB.",
+    intro1: "Spruce Grove families count on Rooter King Canada for prompt arrival, straightforward estimates, and clean workmanship on every plumbing project.",
+    intro2: "Whether you need a leaking toilet fixed, a new kitchen faucet installed, basement rough-in plumbing, or emergency sewer drain clearing, our licensed plumbers serve every Spruce Grove neighbourhood day and night.",
+    challenges: [
+      {
+        title: "Fixture & Pressure-Reducing Valves",
+        desc: "Replacing worn PRVs, shower cartridges, and kitchen shut-off valves prevents silent water waste and sudden bursts."
+      },
+      {
+        title: "Hot Water Tank & Tankless Service",
+        desc: "Flushing sediment, replacing failing elements or gas valves, and installing high-efficiency replacement tanks fast."
+      },
+      {
+        title: "Kitchen & Main Drain Snaking",
+        desc: "Clearing stubborn grease buildup, slow tubs, and backed-up basement floor drains without harsh chemicals."
+      }
+    ],
+    communities: [
+      "Jubilee Park, Heritage Estates & Legacy",
+      "Stoneshire, Spruce Ridge & Harvest Ridge",
+      "Greenbury, Easton & Tonewood",
+      "Prescott, Copperhaven & McLaughlin",
+      "Grove Meadows, Woodhaven & Brookwood",
+      "Hilldowns, Lakeview & Heatherglen"
+    ],
+    faqs: [
+      {
+        q: "Do you serve all areas of Spruce Grove?",
+        a: "Yes, we cover every Spruce Grove neighbourhood from Stoneshire and Harvest Ridge to Copperhaven and Brookwood."
+      },
+      {
+        q: "Can you finish plumbing rough-ins for a Spruce Grove basement suite?",
+        a: "Yes, we handle basement bathroom, wet bar, laundry standpipe, and underground drain rough-ins up to Alberta plumbing code."
+      },
+      {
+        q: "What should I do if a pipe bursts in Spruce Grove?",
+        a: "Shut off your home's main water valve immediately and call +1 (780) 604-6878 for 24/7 emergency dispatch."
+      }
+    ]
+  },
+  {
+    slug: "stony-plain",
+    city: "Stony Plain",
+    name: "Stony Plain, AB",
+    heroDesc: "Rooter King Canada delivers fast, honest 24/7 plumbing, drain cleaning, and water heater services across Stony Plain and Parkland County.",
+    intro1: "From historic Old Town Stony Plain homes to newer subdivisions and nearby rural acreages, Rooter King Canada brings dependable plumbing expertise right to your door.",
+    intro2: "Our technicians handle emergency pipe leaks, sewer line root removal, frost-free hose bibbs, and water heater replacements with transparent pricing 24 Hours / 7 Days a Week.",
+    challenges: [
+      {
+        title: "Older Sewer Lines & Root Clearing",
+        desc: "Mechanical augering and HD camera inspections diagnose and clear root intrusion or pipe bellies in established Stony Plain lots."
+      },
+      {
+        title: "Acreage & Winter Line Protection",
+        desc: "Safeguarding exposed water lines, pressure tanks, and outdoor frost-free taps during severe Alberta winter freezes."
+      },
+      {
+        title: "Dependable Water Heater Repairs",
+        desc: "Fast diagnostics and same-day tank replacements when pilot lights fail, valves drip, or hot water runs cold."
+      }
+    ],
+    communities: [
+      "Old Town, Meridian Cove & Westerra",
+      "Southridge, Woodlands & Genesis on the Lakes",
+      "Graybriar, Whispering Waters & Willow Park",
+      "Silverstone, Brickyard & Lake Westerra",
+      "High Park, St. Andrews & Sunrise Village",
+      "Surrounding Parkland Acreages"
+    ],
+    faqs: [
+      {
+        q: "Do you send licensed plumbers to Stony Plain and nearby acreages?",
+        a: "Yes, Rooter King Canada regularly serves homeowners in Stony Plain and surrounding Parkland County properties 24/7."
+      },
+      {
+        q: "Can you clear a backed-up basement floor drain in Stony Plain?",
+        a: "Yes, our trucks carry commercial drain snakes, hydro-jetting tools, and inspection cameras to restore flow safely."
+      },
+      {
+        q: "How can I request a quote or book a visit in Stony Plain?",
+        a: "Call +1 (780) 604-6878 directly or use the instant WhatsApp booking form on this page."
+      }
+    ]
+  }
+];
+
 /* =====================================================
    GEMINI AI CONFIGURATION
 ===================================================== */
@@ -247,6 +514,28 @@ router.get("/contact", (req, res) => {
     title: "Contact Us | Rooter King Canada",
     success,
     message: "We received your request! Thanks.",
+  });
+});
+
+/* =====================================================
+   DEDICATED SERVICE AREA PAGES
+===================================================== */
+
+router.get("/service-areas", (req, res) => {
+  res.redirect("/service-areas/edmonton");
+});
+
+router.get("/service-areas/:slug", (req, res) => {
+  const area = SERVICE_AREAS.find((a) => a.slug === req.params.slug);
+  if (!area) {
+    return res.redirect("/service-areas/edmonton");
+  }
+  res.render("service-area", {
+    title: `Trusted Plumber in ${area.name} | Rooter King Canada`,
+    area,
+    allAreas: SERVICE_AREAS,
+    services: SERVICES_CATALOG,
+    reviews: REVIEWS_LIST,
   });
 });
 

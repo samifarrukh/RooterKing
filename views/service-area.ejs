@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <meta name="description" content="<%= area.heroDesc %> Call +1 (780) 604-6878 for 24/7 plumbing, drain cleaning, and hot water tank service in <%= area.name %>." />
+  <link rel="icon" type="image/jpeg" href="/images/circle2.jpg" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Mulish', 'Muli', sans-serif; color: #4c5165; }
+    h1, h2, h3, h4 { font-family: 'Manrope', sans-serif; }
+  </style>
+</head>
+<body class="bg-white text-[#1d2332] antialiased">
+
+  <%- include('partials/navbar') %>
+
+  <!-- 1. AREA HERO BANNER -->
+  <section class="relative overflow-hidden bg-[#09285b] text-white">
+    <img
+      src="/images/emergency.jpg"
+      alt="Trusted Plumber in <%= area.name %>"
+      class="absolute inset-0 w-full h-full object-cover opacity-30"
+    />
+    <div class="absolute inset-0 bg-gradient-to-b from-[#071f47]/85 via-[#09285b]/80 to-[#0052da]/85"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 py-16 sm:py-24 text-center">
+      <nav aria-label="Breadcrumb" class="text-xs sm:text-sm font-medium text-white/80 mb-4 flex items-center justify-center gap-2">
+        <a href="/" class="hover:text-white transition-colors">Home</a>
+        <span>/</span>
+        <span class="font-bold text-white"><%= area.name %></span>
+      </nav>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-[54px] font-extrabold tracking-tight leading-[1.12] mb-5">
+        Trusted Plumber in<br /><%= area.name %>
+      </h1>
+
+      <p class="max-w-2xl mx-auto text-sm sm:text-lg text-white/90 leading-relaxed mb-8">
+        <%= area.heroDesc %>
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+        <a
+          href="#booking-section"
+          class="bg-[#E22B29] hover:bg-[#c5201e] text-white px-6 sm:px-8 py-3.5 rounded-[5px] font-bold text-sm sm:text-base shadow-lg transition-all"
+          style="font-family: 'Manrope', sans-serif;"
+        >
+          Book a Plumber in <%= area.city %>
+        </a>
+        <a
+          href="tel:+17806046878"
+          class="border border-white/70 hover:bg-white hover:text-[#09285b] text-white px-6 sm:px-8 py-3.5 rounded-[5px] font-bold text-sm sm:text-base transition-all inline-flex items-center gap-2"
+          style="font-family: 'Manrope', sans-serif;"
+        >
+          <i class="fa-solid fa-phone text-xs"></i>
+          <span>Call +1 (780) 604-6878</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Bottom Wave / Curve Divider -->
+    <div class="relative z-10 w-full overflow-hidden leading-none">
+      <svg viewBox="0 0 1440 56" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-7 sm:h-12 text-white" preserveAspectRatio="none">
+        <path d="M0 32C320 64 680 0 1080 28C1260 40 1370 46 1440 36V56H0V32Z" fill="currentColor"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- 2. LOCAL COVERAGE + COMMUNITIES SIDEBAR -->
+  <section class="py-14 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+      <!-- Left Column: Coverage & Common Challenges -->
+      <div class="lg:col-span-7">
+        <p class="text-[#0052da] text-xs font-bold uppercase tracking-[0.18em] mb-2">
+          LOCAL PLUMBING COVERAGE
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#1d2332] leading-tight mb-5">
+          24/7 Plumbing &amp; Drain Services Across <%= area.city %>
+        </h2>
+
+        <div class="space-y-4 text-[15px] sm:text-base text-[#4c5165] leading-relaxed mb-10">
+          <p><%= area.intro1 %></p>
+          <p><%= area.intro2 %></p>
+        </div>
+
+        <h3 class="text-xl sm:text-2xl font-extrabold text-[#1d2332] mb-5">
+          Common Plumbing Challenges We Solve in <%= area.city %>
+        </h3>
+
+        <div class="space-y-4">
+          <% area.challenges.forEach(function(item) { %>
+            <div class="bg-[#f8fafc] border border-slate-200/80 border-l-4 border-l-[#0052da] rounded-[6px] p-5 sm:p-6">
+              <h4 class="text-base sm:text-lg font-bold text-[#0052da] mb-1.5"><%= item.title %></h4>
+              <p class="text-sm text-[#4c5165] leading-relaxed"><%= item.desc %></p>
+            </div>
+          <% }) %>
+        </div>
+      </div>
+
+      <!-- Right Column: Communities Card & Other Metro Areas -->
+      <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-28">
+        <!-- Card 1: Communities We Serve -->
+        <div class="bg-white border border-slate-200 rounded-[8px] shadow-sm p-6 sm:p-7">
+          <h3 class="text-lg sm:text-xl font-extrabold text-[#1d2332] mb-4">
+            <%= area.city %> Communities We Serve
+          </h3>
+          <ul class="space-y-2.5 text-sm text-[#4c5165] mb-6">
+            <% area.communities.forEach(function(community) { %>
+              <li class="flex items-start gap-2.5">
+                <i class="fa-solid fa-location-dot text-[#E22B29] mt-1 text-xs shrink-0"></i>
+                <span><%= community %></span>
+              </li>
+            <% }) %>
+          </ul>
+          <div class="pt-4 border-t border-slate-100">
+            <p class="text-sm font-bold text-[#1d2332]">
+              24/7 Local Dispatch:
+              <a href="tel:+17806046878" class="text-[#0052da] hover:underline">+1 (780) 604-6878</a>
+            </p>
+            <p class="text-xs text-[#64748b] mt-1">24 Hours / 7 Days a Week &bull; Rapid Local Dispatch</p>
+          </div>
+        </div>
+
+        <!-- Card 2: Other Metro Edmonton Areas -->
+        <div class="bg-white border border-slate-200 rounded-[8px] shadow-sm p-6 sm:p-7">
+          <h3 class="text-base sm:text-lg font-extrabold text-[#1d2332] mb-4">
+            Other Metro Edmonton Areas
+          </h3>
+          <div class="flex flex-wrap gap-2.5">
+            <% allAreas.forEach(function(other) { %>
+              <% const isActive = other.slug === area.slug; %>
+              <a
+                href="/service-areas/<%= other.slug %>"
+                class="px-3.5 py-2 rounded-[5px] text-xs sm:text-sm font-bold transition-colors <%= isActive ? 'bg-[#0052da] text-white shadow-sm' : 'bg-white border border-slate-200 text-[#1d2332] hover:border-[#0052da] hover:text-[#0052da]' %>"
+              >
+                <%= other.name %>
+              </a>
+            <% }) %>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. PLUMBING SERVICES IN CITY GRID -->
+  <section class="py-14 sm:py-20 bg-[#f8fafc] border-y border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <p class="text-[#0052da] text-xs font-bold uppercase tracking-[0.18em] mb-2">
+          SERVICES IN <%= area.city.toUpperCase() %>
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#1d2332] leading-tight mb-3">
+          Plumbing Services in <%= area.city %>
+        </h2>
+        <p class="text-sm sm:text-base text-[#64748b]">
+          Select a service below to review what is included, FAQs, and instant WhatsApp booking options.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <% services.forEach(function(s) { %>
+          <article class="bg-white rounded-[8px] border border-slate-200/80 border-b-[3px] border-b-[#E22B29] p-6 sm:p-7 shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between">
+            <div>
+              <h3 class="text-lg sm:text-xl font-extrabold text-[#0052da] leading-snug mb-3">
+                <a href="/services/<%= s.slug %>" class="hover:underline">
+                  <%= s.title %> in <%= area.city %>
+                </a>
+              </h3>
+              <p class="text-sm text-[#4c5165] leading-relaxed mb-5">
+                <%= s.shortDesc %>
+              </p>
+            </div>
+            <a
+              href="/services/<%= s.slug %>"
+              class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#E22B29] hover:text-[#b81d1b] transition-colors"
+            >
+              <span>Explore <%= s.title %></span>
+              <i class="fa-solid fa-arrow-right text-[11px]"></i>
+            </a>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CUSTOMER REVIEWS SECTION (#E22B29 RED STARS, NO YELLOW) -->
+  <section class="py-14 sm:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-[#0052da] text-xs font-bold uppercase tracking-[0.18em] mb-2">
+          WHAT OUR CUSTOMERS SAY
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#1d2332] leading-tight mb-3">
+          Trusted Across the Edmonton Region
+        </h2>
+        <p class="text-sm sm:text-base text-[#64748b]">
+          Read genuine 5-star customer reviews for Rooter King Canada.
+        </p>
+      </div>
+
+      <!-- Rating Summary Strip -->
+      <div class="max-w-4xl mx-auto bg-[#f8fafc] border border-slate-200/80 rounded-[8px] px-5 sm:px-7 py-4 mb-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-xl font-extrabold text-[#1d2332]">5.0</span>
+          <div class="flex items-center gap-1 text-[#E22B29] text-sm">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <span class="text-xs sm:text-sm text-[#4c5165] font-medium">Verified Local Customer Rating</span>
+        </div>
+        <a
+          href="#booking-section"
+          class="bg-[#0052da] hover:bg-[#0041b3] text-white text-xs sm:text-sm font-bold px-5 py-2.5 rounded-full transition-colors"
+        >
+          Book Service Today
+        </a>
+      </div>
+
+      <!-- 3 Review Cards -->
+      <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <% reviews.forEach(function(rev) { %>
+          <div class="bg-[#f8fafc] border border-slate-200/80 rounded-[8px] p-6 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-1 text-[#E22B29] text-xs mb-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <p class="text-sm text-[#4c5165] leading-relaxed mb-5">"<%= rev.quote %>"</p>
+            </div>
+            <div class="flex items-center gap-3 pt-4 border-t border-slate-200/70">
+              <img src="<%= rev.avatar %>" alt="<%= rev.name %>" class="w-10 h-10 rounded-full object-cover" loading="lazy" />
+              <div>
+                <p class="text-sm font-bold text-[#1d2332]"><%= rev.name %></p>
+                <p class="text-xs text-[#64748b]"><%= rev.role %></p>
+              </div>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. LOCAL PLUMBING FAQS ACCORDION -->
+  <section class="py-14 sm:py-16 bg-[#f8fafc] border-t border-slate-100">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="text-[#0052da] text-xs font-bold uppercase tracking-[0.18em] mb-2">
+          LOCAL QUESTIONS
+        </p>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#1d2332]">
+          <%= area.city %> Plumbing FAQs
+        </h2>
+      </div>
+
+      <div id="area-faq-list" class="space-y-3">
+        <% area.faqs.forEach(function(faq, idx) { %>
+          <div class="faq-item border border-slate-200 rounded-[6px] overflow-hidden bg-white">
+            <button
+              type="button"
+              onclick="toggleAreaFaq(<%= idx %>)"
+              class="faq-trigger w-full px-5 sm:px-6 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base transition-colors cursor-pointer <%= idx === 0 ? 'bg-[#0052da] text-white' : 'bg-white text-[#1d2332] hover:bg-slate-50' %>"
+            >
+              <span><%= faq.q %></span>
+              <i class="fa-solid fa-chevron-down text-xs transition-transform duration-200 <%= idx === 0 ? 'rotate-180' : '' %>"></i>
+            </button>
+            <div class="faq-panel px-5 sm:px-6 py-4 text-sm text-[#4c5165] leading-relaxed border-t border-slate-100 <%= idx === 0 ? '' : 'hidden' %>">
+              <%= faq.a %>
+            </div>
+          </div>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. NEED A PLUMBER IN CITY CTA SPLIT -->
+  <section class="py-14 sm:py-20 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="rounded-[10px] overflow-hidden shadow-lg bg-slate-100">
+        <img
+          src="/images/water-heater.jpg"
+          alt="Plumbing and Water Heater Service in <%= area.name %>"
+          class="w-full h-[320px] sm:h-[380px] object-cover"
+          loading="lazy"
+        />
+      </div>
+
+      <div>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-[#1d2332] leading-tight mb-4">
+          Need a Plumber in <%= area.name %>?
+        </h2>
+        <p class="text-sm sm:text-base text-[#4c5165] leading-relaxed mb-6">
+          Call Rooter King Canada 24/7 at <a href="tel:+17806046878" class="font-bold text-[#0052da] hover:underline">+1 (780) 604-6878</a> or request a service quote online for your <%= area.city %> property.
+        </p>
+
+        <div class="space-y-4 mb-7">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-phone text-[#0052da] mt-1 text-sm"></i>
+            <div>
+              <p class="text-sm font-bold text-[#1d2332]">Contact Details</p>
+              <a href="tel:+17806046878" class="text-sm text-[#4c5165] hover:text-[#0052da]">+1 (780) 604-6878</a>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fa-regular fa-clock text-[#0052da] mt-1 text-sm"></i>
+            <div>
+              <p class="text-sm font-bold text-[#1d2332]">Hours</p>
+              <p class="text-sm text-[#4c5165]">24 Hours / 7 Days a Week &bull; Rapid Local Dispatch</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-location-dot text-[#0052da] mt-1 text-sm"></i>
+            <div>
+              <p class="text-sm font-bold text-[#1d2332]">Areas Served</p>
+              <p class="text-sm text-[#4c5165]">Edmonton, St. Albert, Sherwood Park, Leduc, Spruce Grove &amp; Stony Plain, Alberta</p>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="#booking-section"
+          class="inline-flex items-center justify-center bg-[#E22B29] hover:bg-[#c5201e] text-white px-7 py-3 rounded-[5px] font-bold text-sm shadow-md transition-colors"
+          style="font-family: 'Manrope', sans-serif;"
+        >
+          Book Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. DIRECT WHATSAPP BOOKING SECTION -->
+  <%- include('partials/booking-section') %>
+
+  <%- include('partials/footer') %>
+  <%- include('partials/chatbot') %>
+
+  <script>
+    function toggleAreaFaq(index) {
+      const items = document.querySelectorAll('#area-faq-list .faq-item');
+      items.forEach((item, idx) => {
+        const trigger = item.querySelector('.faq-trigger');
+        const panel = item.querySelector('.faq-panel');
+        const icon = trigger?.querySelector('i');
+        if (!trigger || !panel) return;
+        const isTarget = idx === index;
+        const shouldOpen = isTarget && panel.classList.contains('hidden');
+        if (shouldOpen) {
+          panel.classList.remove('hidden');
+          trigger.classList.add('bg-[#0052da]', 'text-white');
+          trigger.classList.remove('bg-white', 'text-[#1d2332]', 'hover:bg-slate-50');
+          icon?.classList.add('rotate-180');
+        } else {
+          panel.classList.add('hidden');
+          trigger.classList.remove('bg-[#0052da]', 'text-white');
+          trigger.classList.add('bg-white', 'text-[#1d2332]', 'hover:bg-slate-50');
+          icon?.classList.remove('rotate-180');
+        }
+      });
+    }
+  </script>
+</body>
+</html>
