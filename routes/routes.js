@@ -739,6 +739,76 @@ ${message.trim()}
 });
 
 /* =====================================================
+   SITEMAP.XML & ROBOTS.TXT (GOOGLE SEARCH CONSOLE)
+===================================================== */
+
+function getSiteBaseUrl(req) {
+  const host = (req.get("host") || "").toLowerCase();
+  const protoHeader = (req.headers["x-forwarded-proto"] || req.protocol || "https")
+    .toString()
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  const scheme = protoHeader === "http" ? "http" : "https";
+  return host.includes("rooterking.ca")
+    ? `${scheme}://${host}`
+    : "https://rooterking.ca";
+}
+
+router.get("/sitemap.xml", (req, res) => {
+  const baseUrl = getSiteBaseUrl(req);
+  const lastmod = new Date().toISOString().split("T")[0];
+
+  const urls = [
+    { loc: "/", changefreq: "weekly", priority: "1.0" },
+    { loc: "/about", changefreq: "monthly", priority: "0.8" },
+    { loc: "/services", changefreq: "weekly", priority: "0.9" },
+    ...SERVICES_CATALOG.map((s) => ({
+      loc: `/services/${s.slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+    })),
+    ...SERVICE_AREAS.map((a) => ({
+      loc: `/service-areas/${a.slug}`,
+      changefreq: "monthly",
+      priority: a.slug === "edmonton" ? "0.9" : "0.8",
+    })),
+    { loc: "/projects", changefreq: "monthly", priority: "0.7" },
+    { loc: "/contact", changefreq: "monthly", priority: "0.9" },
+  ];
+
+  const xmlItems = urls
+    .map(
+      (u) => `  <url>
+    <loc>${baseUrl}${u.loc}</loc>
+    <lastmod>${lastmod}</lastmod>
+    <changefreq>${u.changefreq}</changefreq>
+    <priority>${u.priority}</priority>
+  </url>`
+    )
+    .join("\n");
+
+  const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${xmlItems}
+</urlset>`;
+
+  res.header("Content-Type", "application/xml; charset=utf-8");
+  return res.status(200).send(xml);
+});
+
+router.get("/robots.txt", (req, res) => {
+  const baseUrl = getSiteBaseUrl(req);
+  const robots = `User-agent: *
+Allow: /
+
+Sitemap: ${baseUrl}/sitemap.xml
+`;
+  res.header("Content-Type", "text/plain; charset=utf-8");
+  return res.status(200).send(robots);
+});
+
+/* =====================================================
    EXPORT ROUTER
 ===================================================== */
 
